@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Partha Pratim Saha | UX &amp; Experience Design Leader</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAFAF8;--ink:#1C1C1C;--mute:#555B57;--line:#E2E4DE;--acc:#1F6F5C;--tint:#E8F0EC;--on:#fff;--glass:rgba(250,250,248,.85);--hf:"Fraunces",Georgia,"Times New Roman",serif;--bf:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101512;--ink:#ECEFEA;--mute:#A3AFA8;--line:#26302B;--acc:#6FCDB0;--tint:#16211C;--on:#101512;--glass:rgba(16,21,18,.85);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101512;--ink:#ECEFEA;--mute:#A3AFA8;--line:#26302B;--acc:#6FCDB0;--tint:#16211C;--on:#101512;--glass:rgba(16,21,18,.85);color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(92px + env(safe-area-inset-top,0px))}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:radial-gradient(900px 520px at 88% -4%,color-mix(in srgb,var(--acc) 15%,transparent),transparent 62%),radial-gradient(760px 520px at -6% 34%,color-mix(in srgb,var(--acc) 9%,transparent),transparent 62%),var(--bg);background-attachment:fixed;color:var(--ink);font:17px/1.65 var(--bf);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--glass);backdrop-filter:blur(14px);z-index:30}
+h1,h2,h3{font-family:var(--hf);margin:0;line-height:1.08;letter-spacing:-.02em;font-weight:600}
+a{color:inherit}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:calc(env(safe-area-inset-top,0px) + 10px);z-index:20;padding:10px 0 0;pointer-events:none}
+nav{display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 10px 0 24px;font:500 14.5px var(--bf);pointer-events:auto;border-radius:999px;background:light-dark(rgba(255,255,255,.55),rgba(255,255,255,.07));border:1px solid light-dark(rgba(255,255,255,.85),rgba(255,255,255,.16));backdrop-filter:blur(24px) saturate(1.8);-webkit-backdrop-filter:blur(24px) saturate(1.8);box-shadow:inset 0 1px 0 light-dark(rgba(255,255,255,.95),rgba(255,255,255,.22)),inset 0 -1px 1px light-dark(rgba(255,255,255,.4),rgba(255,255,255,.06)),0 12px 34px -12px rgba(0,0,0,.25)}
+.brand{font:600 18px var(--hf);text-decoration:none;letter-spacing:-.02em;cursor:default}
+nav ul{list-style:none;display:flex;gap:2px;margin:0;padding:0}
+nav li{position:relative}
+nav li>a{display:block;padding:9px 14px;text-decoration:none;color:var(--mute);border-radius:999px;white-space:nowrap}
+nav li>a:hover,nav li:focus-within>a{color:var(--ink);background:light-dark(rgba(255,255,255,.75),rgba(255,255,255,.12));box-shadow:inset 0 1px 0 light-dark(rgba(255,255,255,.95),rgba(255,255,255,.2))}
+.dd{display:none;position:absolute;right:0;top:100%;min-width:220px;background:light-dark(rgba(255,255,255,.62),rgba(30,38,34,.55));backdrop-filter:blur(28px) saturate(1.8);-webkit-backdrop-filter:blur(28px) saturate(1.8);border:1px solid light-dark(rgba(255,255,255,.85),rgba(255,255,255,.16));border-radius:22px;padding:8px;box-shadow:inset 0 1px 0 light-dark(rgba(255,255,255,.95),rgba(255,255,255,.2)),0 24px 50px -16px rgba(0,0,0,.3);z-index:30}
+.dd::before{content:"";position:absolute;left:0;right:0;top:-16px;height:16px}
+li.open>.dd{display:block}
+@media(hover:hover){li:hover>.dd{display:block}}
+.dd a{display:block;padding:9px 14px;border-radius:14px;text-decoration:none;font-size:14px}
+.dd a:hover{background:light-dark(rgba(255,255,255,.8),rgba(255,255,255,.12))}
+.dd.gr{background:linear-gradient(120deg,color-mix(in srgb,var(--acc) 90%,transparent) 0%,color-mix(in srgb,color-mix(in srgb,var(--acc) 50%,#2F7FD0) 88%,transparent) 100%);border-color:rgba(255,255,255,.42);color:var(--on);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),inset 0 -1px 1px rgba(255,255,255,.18),0 24px 50px -16px color-mix(in srgb,var(--acc) 70%,transparent)}
+.dd.gr a:hover{background:rgba(255,255,255,.24)}
+@media(max-width:760px){nav{justify-content:center;padding:0 4px}.brand{display:none}nav ul{gap:0}nav li>a{padding:8px 7px;font-size:12.5px}.dd{position:fixed;left:12px;right:12px;top:calc(86px + env(safe-area-inset-top,0px))}}
+.hero{padding:104px 0 72px}
+h1{font-size:clamp(38px,6.6vw,88px);max-width:15ch;font-weight:500;letter-spacing:-.03em;line-height:1.04}
+.lede{max-width:40em;margin:32px 0 0;font-size:clamp(18px,2vw,22px);color:var(--mute)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:36px}
+.btn{font:600 15px/1 var(--bf);padding:17px 28px;border-radius:999px;text-decoration:none;border:1px solid light-dark(rgba(255,255,255,.85),rgba(255,255,255,.18));background:light-dark(rgba(255,255,255,.45),rgba(255,255,255,.08));backdrop-filter:blur(22px) saturate(1.8);-webkit-backdrop-filter:blur(22px) saturate(1.8);box-shadow:inset 0 1px 0 light-dark(rgba(255,255,255,.95),rgba(255,255,255,.22)),inset 0 -1px 1px light-dark(rgba(255,255,255,.4),rgba(255,255,255,.05)),0 10px 28px -14px rgba(0,0,0,.28)}
+.btn.p{background:linear-gradient(120deg,color-mix(in srgb,var(--acc) 90%,transparent) 0%,color-mix(in srgb,color-mix(in srgb,var(--acc) 50%,#2F7FD0) 88%,transparent) 100%);border-color:color-mix(in srgb,#fff 42%,transparent);color:var(--on);backdrop-filter:blur(16px) saturate(1.6);-webkit-backdrop-filter:blur(16px) saturate(1.6);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),inset 0 -1px 1px rgba(255,255,255,.18),0 14px 30px -12px color-mix(in srgb,var(--acc) 70%,transparent)}
+.btn:hover{background:light-dark(rgba(255,255,255,.7),rgba(255,255,255,.15));color:var(--ink)}
+.btn.p:hover{filter:brightness(1.1);color:var(--on);background:linear-gradient(120deg,color-mix(in srgb,var(--acc) 90%,transparent) 0%,color-mix(in srgb,color-mix(in srgb,var(--acc) 50%,#2F7FD0) 88%,transparent) 100%)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:80px 0 0}
+.facts dt{font:500 clamp(26px,3.4vw,40px)/1.1 var(--hf);letter-spacing:-.03em}
+.facts dd{margin:6px 0 0;color:var(--mute);font-size:15px}
+.facts div{padding:22px 24px;border:1px solid var(--line);border-radius:22px;background:var(--tint)}
+section{padding:88px 0;border-top:1px solid var(--line)}
+.split{display:grid;grid-template-columns:300px 1fr;gap:56px}
+.split>h2{font-size:clamp(28px,3.6vw,44px);align-self:start;position:sticky;top:96px}
+.split>h2 small{display:block;margin-top:14px;font:400 16px/1.55 var(--bf);letter-spacing:0;color:var(--mute)}
+@media(max-width:860px){.split{grid-template-columns:1fr;gap:28px}.split>h2{position:static}.facts{grid-template-columns:1fr;gap:20px}.hero{padding:64px 0 48px}section{padding:60px 0}}
+.defs{margin:0}
+.defs div{display:grid;grid-template-columns:240px 1fr;gap:24px;padding:22px 0;border-top:1px solid var(--line)}
+.defs div:first-child{border-top:0;padding-top:0}
+.defs dt{font:600 20px/1.25 var(--hf);letter-spacing:-.02em}
+.defs dd{margin:0;color:var(--mute);max-width:46ch}
+@media(max-width:700px){.defs div{grid-template-columns:1fr;gap:6px}}
+.steps{margin:0;padding:0;list-style:none}
+.step{display:grid;grid-template-columns:64px 1fr;gap:16px;padding:26px 0;border-top:1px solid var(--line)}
+.step:first-child{border-top:0;padding-top:0}
+.step b{font:600 34px/1 var(--hf);color:var(--acc);letter-spacing:-.04em}
+.step h3{font-size:22px;margin-bottom:8px}
+.step p{margin:0;color:var(--mute);max-width:56ch}
+.index{display:block}
+.row{display:grid;grid-template-columns:1fr 200px 130px;gap:16px;align-items:center;padding:22px 12px;border-top:1px solid var(--line);text-decoration:none;transition:background .2s}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row:hover,.row:focus-visible{background:var(--tint)}
+.row .t{font:600 clamp(22px,3vw,32px)/1.1 var(--hf);letter-spacing:-.03em}
+.row .d{color:var(--mute);font-size:15px}
+.row .g{justify-self:end;font:600 14px var(--bf);color:var(--acc)}
+@media(max-width:700px){.row{grid-template-columns:1fr auto}.row .d{grid-column:1;grid-row:2}.row .g{grid-row:1;grid-column:2}}
+.list{display:flex;flex-wrap:wrap;align-items:flex-start;align-content:flex-start;gap:10px;margin:0;padding:0;list-style:none}
+.list li{padding:10px 16px;border:1px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:999px;font-size:15.5px;background:none}
+.edu p{margin:0 0 14px;color:var(--mute);max-width:52ch}
+.edu p b{color:var(--ink);font-weight:600}
+.edu h3{font-size:20px;margin:0 0 14px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+@media(max-width:760px){.two{grid-template-columns:1fr;gap:36px}}
+.contact h2{font-size:clamp(36px,6vw,76px);max-width:12ch;font-weight:500}
+.contact p{max-width:40em;color:var(--mute);margin:24px 0 0;font-size:19px}
+.ol{font:500 15px/1 var(--bf);padding:16px 24px;border:1px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:999px;text-decoration:none;color:var(--ink);cursor:default}
+nav li>.navbtn{display:block;padding:9px 14px;border:0;background:none;font:inherit;color:var(--mute);border-radius:999px;white-space:nowrap;cursor:pointer}
+nav li>.navbtn:hover,nav li.open>.navbtn{color:var(--ink);background:light-dark(rgba(255,255,255,.75),rgba(255,255,255,.12))}
+.navbtn:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.dd a[aria-current="page"]{background:rgba(255,255,255,.28)}
+@media(max-width:760px){nav li>.navbtn{padding:8px 7px;font-size:12.5px}}
+.pn{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.pn a{display:block;padding:16px 24px;border:1px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:22px;text-decoration:none;max-width:100%}
+.pn a:hover{border-color:var(--acc)}
+.pn small{display:block;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.pn span{font:600 18px var(--hf)}
+.pn .nx{margin-left:auto;text-align:right}
+.dd,.dd.gr{background:linear-gradient(120deg,var(--acc),color-mix(in srgb,var(--acc) 50%,#2F7FD0))}
+footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+@media(prefers-reduced-transparency:reduce){nav,.dd,.btn{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}nav,.dd:not(.gr),.btn:not(.p){background:var(--bg)!important}.dd.gr{background:linear-gradient(120deg,var(--acc),color-mix(in srgb,var(--acc) 50%,#2F7FD0))!important}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav aria-label="Primary">
+<a class="brand" href="#home">Partha Pratim Saha</a>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><button class="navbtn" type="button" aria-haspopup="true" aria-expanded="false">Projects ▾</button>
+<div class="dd gr">
+<a href="#projects">All projects</a>
+<a href="projects/pfizer-ai-wearable.html">Pfizer - AI Wearable</a>
+<a href="projects/kpmg-am.html">KPMG AM</a>
+<a href="projects/1modeling.html">1Modeling</a>
+<a href="projects/project-360.html">Project 360</a>
+<a href="projects/medical-insurance.html">Medical Insurance</a>
+<a href="projects/member-portal.html">Member Portal</a>
+<a href="projects/rental-car.html">Rental Car</a>
+<a href="projects/illustrations.html">Illustrations</a>
+<a href="projects/sculpture.html">Sculpture</a>
+<a href="projects/others.html">Others</a>
+</div></li>
+<li><a href="#tools">Tools</a></li>
+<li><a href="#education">Education &amp; Skills</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul></nav></div></header>
+
+<main id="home">
+<div class="wrap"><div class="hero">
+<h1>Experience strategy that turns complex systems into products people trust.</h1>
+<p class="lede">I lead UX strategy and design delivery for global clients, aligning user needs, business goals and engineering reality across web, mobile, enterprise and omnichannel platforms.</p>
+<div class="cta"><a class="btn p" href="#projects">View selected work</a><a class="btn" href="#contact">Start a conversation</a></div>
+<dl class="facts">
+<div><dt>20+ years</dt><dd>Experience design</dd></div>
+<div><dt>5.5+ years</dt><dd>Onsite across North America</dd></div>
+<div><dt>Senior Manager, UX</dt><dd>Ascendion, leading international clients</dd></div>
+</dl>
+</div></div>
+
+<section><div class="wrap split">
+<h2>What I lead<small>Strategy and craft in one leader: setting direction, building the team and still knowing what a pixel should do.</small></h2>
+<dl class="defs">
+<div><dt>Experience strategy</dt><dd>Translating business objectives into an experience vision, and aligning teams, stakeholders and executives behind it.</dd></div>
+<div><dt>Research and insight</dt><dd>Personas, journeys, heuristic evaluation, card sorting and usability testing keep decisions grounded in evidence.</dd></div>
+<div><dt>Design systems and governance</dt><dd>Scalable style guides, component specifications and icon libraries that keep design and development in lockstep.</dd></div>
+<div><dt>Accessibility and inclusion</dt><dd>WCAG-conscious design so products work for everyone and meet client and regulatory expectations.</dd></div>
+<div><dt>Team leadership</dt><dd>High-performing multidisciplinary teams, clear task distribution, mentoring and consistent design standards.</dd></div>
+<div><dt>Cross-functional partnership</dt><dd>A trusted partner to Product, Engineering, business analysts and executive leadership.</dd></div>
+</dl>
+</div></section>
+
+<section><div class="wrap split">
+<h2>How I run a project<small>One repeatable, collaborative lifecycle, owned from the first client conversation to final release.</small></h2>
+<ol class="steps">
+<li class="step"><b>1</b><div><h3>Discover</h3><p>Client interviews, a legacy system review, user pain points and a clear read on expectations before design begins.</p></div></li>
+<li class="step"><b>2</b><div><h3>Define and explore</h3><p>Collaborative journeys and whiteboarding, personas, heuristic evaluation, card sorting, then low- and high-fidelity wireframes.</p></div></li>
+<li class="step"><b>3</b><div><h3>Validate</h3><p>Design options tested with real users, followed by a retrospective so each iteration teaches the team something.</p></div></li>
+<li class="step"><b>4</b><div><h3>Design</h3><p>Visual design within brand guidelines and WCAG requirements, reviewed with the client through to final approval.</p></div></li>
+<li class="step"><b>5</b><div><h3>Systemize</h3><p>A developer-ready style guide for type, color, buttons, spacing and modals, plus custom SVG icons and an icon font package.</p></div></li>
+<li class="step"><b>6</b><div><h3>Deliver and assure</h3><p>Close partnership with stakeholders, analysts and developers, with design QA at every build phase and test reports that speed up fixes.</p></div></li>
+</ol>
+</div></section>
+
+<section id="projects"><div class="wrap split">
+<h2>Selected work<small>Enterprise platforms, healthcare experiences, consumer journeys and hand-made craft.</small></h2>
+<div class="index">
+<a class="row" href="projects/pfizer-ai-wearable.html"><span class="t">Pfizer - AI Wearable</span><span class="d">Healthcare</span><span class="g">View case study</span></a>
+<a class="row" href="projects/kpmg-am.html"><span class="t">KPMG AM</span><span class="d">Enterprise</span><span class="g">View case study</span></a>
+<a class="row" href="projects/1modeling.html"><span class="t">1Modeling</span><span class="d">Product</span><span class="g">View case study</span></a>
+<a class="row" href="projects/project-360.html"><span class="t">Project 360</span><span class="d">Product</span><span class="g">View case study</span></a>
+<a class="row" href="projects/medical-insurance.html"><span class="t">Medical Insurance</span><span class="d">Healthcare</span><span class="g">View case study</span></a>
+<a class="row" href="projects/member-portal.html"><span class="t">Member Portal</span><span class="d">Healthcare</span><span class="g">View case study</span></a>
+<a class="row" href="projects/rental-car.html"><span class="t">Rental Car</span><span class="d">Travel and mobility</span><span class="g">View case study</span></a>
+<a class="row" href="projects/illustrations.html"><span class="t">Illustrations</span><span class="d">Craft</span><span class="g">View gallery</span></a>
+<a class="row" href="projects/sculpture.html"><span class="t">Sculpture</span><span class="d">Craft</span><span class="g">View gallery</span></a>
+<a class="row" href="projects/others.html"><span class="t">Others</span><span class="d">More work</span><span class="g">Explore</span></a>
+</div>
+</div></section>
+
+<section id="tools"><div class="wrap split">
+<h2>Tools<small>Digital tools for speed and fidelity, and still the pencil and paper where ideas begin.</small></h2>
+<ul class="list"><li>Figma</li><li>Claude</li><li>Sketch</li><li>Adobe XD</li><li>Axure RP</li><li>Photoshop</li><li>Illustrator</li><li>InDesign</li><li>Adobe Flash</li><li>Pencil and paper</li></ul>
+</div></section>
+
+<section id="education"><div class="wrap split">
+<h2>Education and skills</h2>
+<div class="two">
+<div class="edu"><h3>Education</h3>
+<p><b>Bachelor of Applied Arts</b><br>Government College of Art &amp; Craft, Calcutta</p>
+<p>Higher Secondary, Government College of Art &amp; Craft, Calcutta</p>
+<p>Secondary, West Bengal Board (WBBSE)</p></div>
+<div class="edu"><h3>Core skills</h3>
+<ul class="list"><li>UX strategy</li><li>Design systems</li><li>Accessibility</li><li>Service design</li><li>User research</li><li>Visual design</li><li>Illustration</li><li>Team leadership</li><li>Stakeholder management</li></ul></div>
+</div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+<h2>Let’s connect.</h2>
+<p>I’m glad to talk about design leadership, team building or your next product challenge.</p>
+<div class="cta"><a class="btn p" href="https://www.linkedin.com/in/partha-pratim-saha-845a9439" target="_blank" rel="noopener">LinkedIn</a><a class="ol" href="mailto:getpartha21@gmail.com">getpartha21@gmail.com</a><a class="ol" href="tel:+918334922293">+91 83349 22293</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Partha Pratim Saha</div></footer>
+<script>
+(function(){var b=document.querySelector('.navbtn');if(!b)return;var li=b.parentNode;
+function set(o){b.setAttribute('aria-expanded',o?'true':'false');li.classList.toggle('open',o)}
+b.addEventListener('click',function(e){e.stopPropagation();set(!li.classList.contains('open'))});
+document.addEventListener('click',function(e){if(!li.contains(e.target))set(false)});
+li.addEventListener('click',function(e){if(e.target.closest('.dd a'))set(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&li.classList.contains('open')){set(false);b.focus()}});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sculpture | Partha Pratim Saha</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAFAF8;--ink:#1C1C1C;--mute:#555B57;--line:#E2E4DE;--acc:#1F6F5C;--tint:#E8F0EC;--on:#fff;--hf:"Fraunces",Georgia,"Times New Roman",serif;--bf:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101512;--ink:#ECEFEA;--mute:#A3AFA8;--line:#26302B;--acc:#6FCDB0;--tint:#16211C;--on:#101512;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101512;--ink:#ECEFEA;--mute:#A3AFA8;--line:#26302B;--acc:#6FCDB0;--tint:#16211C;--on:#101512;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(92px + env(safe-area-inset-top,0px))}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:radial-gradient(900px 520px at 88% -4%,color-mix(in srgb,var(--acc) 15%,transparent),transparent 62%),radial-gradient(760px 520px at -6% 34%,color-mix(in srgb,var(--acc) 9%,transparent),transparent 62%),var(--bg);background-attachment:fixed;color:var(--ink);font:17px/1.7 var(--bf);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--hf);margin:0;font-weight:600;letter-spacing:-.02em;line-height:1.1}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:calc(env(safe-area-inset-top,0px) + 10px);z-index:20;padding:10px 0 0;pointer-events:none}
+nav{display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 10px 0 24px;font:500 14.5px var(--bf);pointer-events:auto;border-radius:999px;background:light-dark(rgba(255,255,255,.55),rgba(255,255,255,.07));border:1px solid light-dark(rgba(255,255,255,.85),rgba(255,255,255,.16));backdrop-filter:blur(24px) saturate(1.8);-webkit-backdrop-filter:blur(24px) saturate(1.8);box-shadow:inset 0 1px 0 light-dark(rgba(255,255,255,.95),rgba(255,255,255,.22)),0 12px 34px -12px rgba(0,0,0,.25)}
+.brand{font:600 18px var(--hf);text-decoration:none;cursor:default}
+nav ul{list-style:none;display:flex;gap:2px;margin:0;padding:0}
+nav li{position:relative}
+nav li>a{display:block;padding:9px 14px;text-decoration:none;color:var(--mute);border-radius:999px;white-space:nowrap}
+nav li>a:hover,nav li:focus-within>a{color:var(--ink);background:light-dark(rgba(255,255,255,.75),rgba(255,255,255,.12))}
+.dd{display:none;position:absolute;right:0;top:100%;min-width:230px;margin-top:0;border-radius:22px;padding:8px;background:linear-gradient(120deg,color-mix(in srgb,var(--acc) 90%,transparent),color-mix(in srgb,color-mix(in srgb,var(--acc) 50%,#2F7FD0) 88%,transparent));border:1px solid rgba(255,255,255,.42);color:var(--on);backdrop-filter:blur(28px) saturate(1.8);-webkit-backdrop-filter:blur(28px) saturate(1.8);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 24px 50px -16px color-mix(in srgb,var(--acc) 70%,transparent);z-index:30}
+.dd::before{content:"";position:absolute;left:0;right:0;top:-16px;height:16px}
+li.open>.dd{display:block}
+@media(hover:hover){li:hover>.dd{display:block}}
+.dd a{display:block;padding:9px 14px;border-radius:14px;text-decoration:none;font-size:14px}
+.dd a:hover{background:rgba(255,255,255,.24)}
+@media(max-width:760px){nav{justify-content:center;padding:0 4px}.brand{display:none}nav ul{gap:0}nav li>a{padding:8px 7px;font-size:12.5px}.dd{position:fixed;left:12px;right:12px;top:calc(86px + env(safe-area-inset-top,0px))}}
+.hero{padding:72px 0 40px}
+.back{display:inline-block;margin-bottom:28px;font-size:15px;color:var(--mute);text-decoration:none}
+.back:hover{color:var(--acc)}
+h1{font-size:clamp(36px,6vw,72px);font-weight:500;letter-spacing:-.03em;line-height:1.04;max-width:16ch}
+.lede{max-width:40em;margin:24px 0 0;font-size:clamp(18px,2vw,21px);color:var(--mute)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:48px 0 0}
+.facts div{padding:18px 20px;border:1px solid var(--line);border-radius:22px;background:var(--tint)}
+.facts dt{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.facts dd{margin:6px 0 0;font:600 16px/1.35 var(--bf)}
+@media(max-width:860px){.facts{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.facts{grid-template-columns:1fr}}
+section{padding:64px 0;border-top:1px solid var(--line)}
+.split{display:grid;grid-template-columns:240px 1fr;gap:48px}
+.split>h2{font-size:clamp(26px,3vw,36px);align-self:start;position:sticky;top:96px}
+@media(max-width:860px){.split{grid-template-columns:1fr;gap:20px}.split>h2{position:static}section{padding:48px 0}}
+.split.full{grid-template-columns:1fr;gap:20px}.split.full>h2{position:static}
+.prose p{margin:0 0 16px;max-width:62ch}
+.prose p:last-child{margin-bottom:0}
+.issues{margin:20px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+.issues li{padding:9px 16px;border:1px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:999px;font-size:15px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:32px;padding:26px 0;border-top:1px solid var(--line)}
+.pair:first-of-type{border-top:0;padding-top:0}
+.pair small{display:block;margin-bottom:6px;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.pair p{margin:0}
+@media(max-width:760px){.pair{grid-template-columns:1fr;gap:14px}}
+figure{margin:0 0 20px}
+figure img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line);background:#fff}
+figcaption{margin-top:8px;font-size:14px;color:var(--mute)}
+.shots{display:grid;grid-template-columns:1fr;gap:28px}
+.takeaways{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.takeaways h3{font-size:20px;margin-bottom:8px}
+.takeaways p{margin:0;color:var(--mute)}
+@media(max-width:760px){.takeaways{grid-template-columns:1fr}}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.btn{font:600 15px/1 var(--bf);padding:17px 28px;border-radius:999px;text-decoration:none;color:var(--on);background:linear-gradient(120deg,color-mix(in srgb,var(--acc) 90%,transparent),color-mix(in srgb,color-mix(in srgb,var(--acc) 50%,#2F7FD0) 88%,transparent));border:1px solid rgba(255,255,255,.42);backdrop-filter:blur(16px) saturate(1.6);-webkit-backdrop-filter:blur(16px) saturate(1.6);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 14px 30px -12px color-mix(in srgb,var(--acc) 70%,transparent)}
+.btn:hover{filter:brightness(1.1)}
+.ol{font:500 15px/1 var(--bf);padding:16px 24px;border:1px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:999px;text-decoration:none}
+.facts{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:22px;align-items:start}
+.gal figure,.one figure{margin:0}
+.one{display:grid;gap:22px;margin-top:22px}
+.mason{columns:3 260px;column-gap:16px;margin-top:22px}
+.mason figure{margin:0 0 16px;break-inside:avoid}
+.narrow{max-width:560px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0;padding:0;list-style:none}
+.chips li{padding:9px 16px;border:1px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:999px;font-size:15px}
+nav li>.navbtn{display:block;padding:9px 14px;border:0;background:none;font:inherit;color:var(--mute);border-radius:999px;white-space:nowrap;cursor:pointer}
+nav li>.navbtn:hover,nav li.open>.navbtn{color:var(--ink);background:light-dark(rgba(255,255,255,.75),rgba(255,255,255,.12))}
+.navbtn:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.dd a[aria-current="page"]{background:rgba(255,255,255,.28)}
+@media(max-width:760px){nav li>.navbtn{padding:8px 7px;font-size:12.5px}}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pn a{display:block;padding:16px 24px;border:1px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:22px;text-decoration:none;max-width:100%}
+.pn a:hover{border-color:var(--acc)}
+.pn small{display:block;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.pn span{font:600 18px var(--hf)}
+.pn .nx{grid-column:2;text-align:right}
+@media(max-width:640px){.pn{grid-template-columns:1fr}.pn .nx{grid-column:auto}}
+.dd,.dd.gr{background:linear-gradient(120deg,var(--acc),color-mix(in srgb,var(--acc) 50%,#2F7FD0))}
+footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+@media(prefers-reduced-transparency:reduce){nav{backdrop-filter:none;background:var(--bg)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav aria-label="Primary">
+<a class="brand" href="../index.html">Partha Pratim Saha</a>
+<ul>
+<li><a href="../index.html">Home</a></li>
+<li><button class="navbtn" type="button" aria-haspopup="true" aria-expanded="false">Projects ▾</button>
+<div class="dd">
+<a href="../index.html#projects">All projects</a>
+<a href="pfizer-ai-wearable.html">Pfizer - AI Wearable</a>
+<a href="kpmg-am.html">KPMG AM</a>
+<a href="1modeling.html">1Modeling</a>
+<a href="project-360.html">Project 360</a>
+<a href="medical-insurance.html">Medical Insurance</a>
+<a href="member-portal.html">Member Portal</a>
+<a href="rental-car.html">Rental Car</a>
+<a href="illustrations.html">Illustrations</a>
+<a href="sculpture.html" aria-current="page">Sculpture</a>
+<a href="others.html">Others</a>
+</div></li>
+<li><a href="../index.html#tools">Tools</a></li>
+<li><a href="../index.html#education">Education &amp; Skills</a></li>
+<li><a href="../index.html#contact">Contact</a></li>
+</ul></nav></div></header>
+
+<main>
+<div class="wrap"><div class="hero">
+<a class="back" href="../index.html#projects">Back to all projects</a>
+<h1>Sculpture</h1>
+<p class="lede">Sculpture in epoxy resin, a hands-on craft from my art college background that sharpens my eye for form, proportion and finish.</p>
+<dl class="facts"><div><dt>Material</dt><dd>Epoxy resin</dd></div><div><dt>Training</dt><dd>Government College of Art & Craft, Calcutta</dd></div></dl>
+</div></div>
+<section><div class="wrap split full"><h2>Epoxy resin work</h2><div><div class="prose"><p>A selection of my sculptures, all made from epoxy resin.</p></div><div class="mason"><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_fc01fb99431142058bace72ea0d9c3e9~mv2.jpg" alt="Epoxy resin sculpture 1"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_e8db9e6cc7b541f48385548845e3fd53~mv2.jpg" alt="Epoxy resin sculpture 2"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_e0d9d9710abe4142aebce6714ad61a4a~mv2.jpg" alt="Epoxy resin sculpture 3"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_42e903e598d74f59a50542b559fd7802~mv2.jpg" alt="Epoxy resin sculpture 4"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_85aab730e17844a0b35065d9e5e5dc4b~mv2.jpg" alt="Epoxy resin sculpture 5"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_b8f9391d0ab144ceaf86ab347c734dc1~mv2.jpg" alt="Epoxy resin sculpture 6"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_b9ef88241b6e46dea032a2f1a14fd3e3~mv2.jpg" alt="Epoxy resin sculpture 7"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_719dda02a50c40e6a1bed84f40916dd7~mv2.jpg" alt="Epoxy resin sculpture 8"></figure></div></div></div></section>
+<section><div class="wrap">
+<div class="cta"><a class="btn" href="../index.html#projects">Back to all projects</a><a class="ol" href="../index.html#contact">Get in touch</a></div>
+</div></section>
+<section><div class="wrap"><div class="pn" role="navigation" aria-label="Project navigation"><a href="illustrations.html"><small>Previous project</small><span>Illustrations</span></a><a class="nx" href="others.html"><small>Next project</small><span>Others</span></a></div></div></section>
+</main>
+<footer><div class="wrap">© 2026 Partha Pratim Saha</div></footer>
+<script>
+(function(){var b=document.querySelector('.navbtn');if(!b)return;var li=b.parentNode;
+function set(o){b.setAttribute('aria-expanded',o?'true':'false');li.classList.toggle('open',o)}
+b.addEventListener('click',function(e){e.stopPropagation();set(!li.classList.contains('open'))});
+document.addEventListener('click',function(e){if(!li.contains(e.target))set(false)});
+li.addEventListener('click',function(e){if(e.target.closest('.dd a'))set(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&li.classList.contains('open')){set(false);b.focus()}});
+})();
+</script>
+</body>
+</html>

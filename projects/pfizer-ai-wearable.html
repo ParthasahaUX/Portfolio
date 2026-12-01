@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pfizer AI Wearable | Partha Pratim Saha</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAFAF8;--ink:#1C1C1C;--mute:#555B57;--line:#E2E4DE;--acc:#1F6F5C;--tint:#E8F0EC;--on:#fff;--hf:"Fraunces",Georgia,"Times New Roman",serif;--bf:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101512;--ink:#ECEFEA;--mute:#A3AFA8;--line:#26302B;--acc:#6FCDB0;--tint:#16211C;--on:#101512;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101512;--ink:#ECEFEA;--mute:#A3AFA8;--line:#26302B;--acc:#6FCDB0;--tint:#16211C;--on:#101512;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(92px + env(safe-area-inset-top,0px))}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:radial-gradient(900px 520px at 88% -4%,color-mix(in srgb,var(--acc) 15%,transparent),transparent 62%),radial-gradient(760px 520px at -6% 34%,color-mix(in srgb,var(--acc) 9%,transparent),transparent 62%),var(--bg);background-attachment:fixed;color:var(--ink);font:17px/1.7 var(--bf);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--hf);margin:0;font-weight:600;letter-spacing:-.02em;line-height:1.1}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:calc(env(safe-area-inset-top,0px) + 10px);z-index:20;padding:10px 0 0;pointer-events:none}
+nav{display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 10px 0 24px;font:500 14.5px var(--bf);pointer-events:auto;border-radius:999px;background:light-dark(rgba(255,255,255,.55),rgba(255,255,255,.07));border:1px solid light-dark(rgba(255,255,255,.85),rgba(255,255,255,.16));backdrop-filter:blur(24px) saturate(1.8);-webkit-backdrop-filter:blur(24px) saturate(1.8);box-shadow:inset 0 1px 0 light-dark(rgba(255,255,255,.95),rgba(255,255,255,.22)),0 12px 34px -12px rgba(0,0,0,.25)}
+.brand{font:600 18px var(--hf);text-decoration:none;cursor:default}
+nav ul{list-style:none;display:flex;gap:2px;margin:0;padding:0}
+nav li{position:relative}
+nav li>a{display:block;padding:9px 14px;text-decoration:none;color:var(--mute);border-radius:999px;white-space:nowrap}
+nav li>a:hover,nav li:focus-within>a{color:var(--ink);background:light-dark(rgba(255,255,255,.75),rgba(255,255,255,.12))}
+.dd{display:none;position:absolute;right:0;top:100%;min-width:230px;margin-top:0;border-radius:22px;padding:8px;background:linear-gradient(120deg,color-mix(in srgb,var(--acc) 90%,transparent),color-mix(in srgb,color-mix(in srgb,var(--acc) 50%,#2F7FD0) 88%,transparent));border:1px solid rgba(255,255,255,.42);color:var(--on);backdrop-filter:blur(28px) saturate(1.8);-webkit-backdrop-filter:blur(28px) saturate(1.8);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 24px 50px -16px color-mix(in srgb,var(--acc) 70%,transparent);z-index:30}
+.dd::before{content:"";position:absolute;left:0;right:0;top:-16px;height:16px}
+li.open>.dd{display:block}
+@media(hover:hover){li:hover>.dd{display:block}}
+.dd a{display:block;padding:9px 14px;border-radius:14px;text-decoration:none;font-size:14px}
+.dd a:hover{background:rgba(255,255,255,.24)}
+@media(max-width:760px){nav{justify-content:center;padding:0 4px}.brand{display:none}nav ul{gap:0}nav li>a{padding:8px 7px;font-size:12.5px}.dd{position:fixed;left:12px;right:12px;top:calc(86px + env(safe-area-inset-top,0px))}}
+.hero{padding:72px 0 40px}
+.back{display:inline-block;margin-bottom:28px;font-size:15px;color:var(--mute);text-decoration:none}
+.back:hover{color:var(--acc)}
+h1{font-size:clamp(36px,6vw,72px);font-weight:500;letter-spacing:-.03em;line-height:1.04;max-width:16ch}
+.lede{max-width:40em;margin:24px 0 0;font-size:clamp(18px,2vw,21px);color:var(--mute)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:48px 0 0}
+.facts div{padding:18px 20px;border:1px solid var(--line);border-radius:22px;background:var(--tint)}
+.facts dt{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.facts dd{margin:6px 0 0;font:600 16px/1.35 var(--bf)}
+@media(max-width:860px){.facts{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.facts{grid-template-columns:1fr}}
+section{padding:64px 0;border-top:1px solid var(--line)}
+.split{display:grid;grid-template-columns:240px 1fr;gap:48px}
+.split>h2{font-size:clamp(26px,3vw,36px);align-self:start;position:sticky;top:96px}
+@media(max-width:860px){.split{grid-template-columns:1fr;gap:20px}.split>h2{position:static}section{padding:48px 0}}
+.split.full{grid-template-columns:1fr;gap:20px}.split.full>h2{position:static}
+.prose p{margin:0 0 16px;max-width:62ch}
+.prose p:last-child{margin-bottom:0}
+.issues{margin:20px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+.issues li{padding:9px 16px;border:1px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:999px;font-size:15px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:32px;padding:26px 0;border-top:1px solid var(--line)}
+.pair:first-of-type{border-top:0;padding-top:0}
+.pair small{display:block;margin-bottom:6px;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.pair p{margin:0}
+@media(max-width:760px){.pair{grid-template-columns:1fr;gap:14px}}
+figure{margin:0 0 20px}
+figure img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line);background:#fff}
+figcaption{margin-top:8px;font-size:14px;color:var(--mute)}
+.shots{display:grid;grid-template-columns:1fr;gap:28px}
+.takeaways{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.takeaways h3{font-size:20px;margin-bottom:8px}
+.takeaways p{margin:0;color:var(--mute)}
+@media(max-width:760px){.takeaways{grid-template-columns:1fr}}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.btn{font:600 15px/1 var(--bf);padding:17px 28px;border-radius:999px;text-decoration:none;color:var(--on);background:linear-gradient(120deg,color-mix(in srgb,var(--acc) 90%,transparent),color-mix(in srgb,color-mix(in srgb,var(--acc) 50%,#2F7FD0) 88%,transparent));border:1px solid rgba(255,255,255,.42);backdrop-filter:blur(16px) saturate(1.6);-webkit-backdrop-filter:blur(16px) saturate(1.6);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 14px 30px -12px color-mix(in srgb,var(--acc) 70%,transparent)}
+.btn:hover{filter:brightness(1.1)}
+.ol{font:500 15px/1 var(--bf);padding:16px 24px;border:1px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:999px;text-decoration:none}
+.phones{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.phones figure{margin:0}
+.phones img{border-radius:26px;border:0;background:none;box-shadow:0 18px 40px -18px rgba(0,0,0,.45)}
+.phones figcaption{margin-top:10px;font-size:13.5px;line-height:1.4}
+.stage{margin-top:44px}
+.stage h3{font-size:24px;margin-bottom:6px}
+.stage>p{color:var(--mute);margin:0 0 22px;max-width:62ch}
+@media(max-width:760px){.phones{grid-template-columns:repeat(2,1fr);gap:16px}}
+nav li>.navbtn{display:block;padding:9px 14px;border:0;background:none;font:inherit;color:var(--mute);border-radius:999px;white-space:nowrap;cursor:pointer}
+nav li>.navbtn:hover,nav li.open>.navbtn{color:var(--ink);background:light-dark(rgba(255,255,255,.75),rgba(255,255,255,.12))}
+.navbtn:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.dd a[aria-current="page"]{background:rgba(255,255,255,.28)}
+@media(max-width:760px){nav li>.navbtn{padding:8px 7px;font-size:12.5px}}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pn a{display:block;padding:16px 24px;border:1px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:22px;text-decoration:none;max-width:100%}
+.pn a:hover{border-color:var(--acc)}
+.pn small{display:block;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.pn span{font:600 18px var(--hf)}
+.pn .nx{grid-column:2;text-align:left;justify-self:end}
+@media(max-width:640px){.pn{grid-template-columns:1fr}.pn .nx{grid-column:auto}}
+.dd,.dd.gr{background:linear-gradient(120deg,var(--acc),color-mix(in srgb,var(--acc) 50%,#2F7FD0))}
+footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+@media(prefers-reduced-transparency:reduce){nav{backdrop-filter:none;background:var(--bg)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav aria-label="Primary">
+<a class="brand" href="../index.html">Partha Pratim Saha</a>
+<ul>
+<li><a href="../index.html">Home</a></li>
+<li><button class="navbtn" type="button" aria-haspopup="true" aria-expanded="false">Projects ▾</button>
+<div class="dd">
+<a href="../index.html#projects">All projects</a>
+<a href="pfizer-ai-wearable.html" aria-current="page">Pfizer - AI Wearable</a>
+<a href="kpmg-am.html">KPMG AM</a>
+<a href="1modeling.html">1Modeling</a>
+<a href="project-360.html">Project 360</a>
+<a href="medical-insurance.html">Medical Insurance</a>
+<a href="member-portal.html">Member Portal</a>
+<a href="rental-car.html">Rental Car</a>
+<a href="illustrations.html">Illustrations</a>
+<a href="sculpture.html">Sculpture</a>
+<a href="others.html">Others</a>
+</div></li>
+<li><a href="../index.html#tools">Tools</a></li>
+<li><a href="../index.html#education">Education &amp; Skills</a></li>
+<li><a href="../index.html#contact">Contact</a></li>
+</ul></nav></div></header>
+
+<main>
+<div class="wrap"><div class="hero">
+<a class="back" href="../index.html#projects">Back to all projects</a>
+<h1>Pfizer: Batch Buddy</h1>
+<p class="lede">A voice-first AI companion that stays with operators through aseptic set-up, logs what happens and flags risk in the moment, hands-free.</p>
+<dl class="facts">
+<div><dt>Client</dt><dd>Pfizer</dd></div>
+<div><dt>Product</dt><dd>Voice-first AI assistant for wearables</dd></div>
+<div><dt>Setting</dt><dd>Aseptic filling set-up in a Grade A zone</dd></div>
+<div><dt>My remit</dt><dd>Requirements, scope, content, UX handoff and background audio</dd></div>
+</dl>
+</div></div>
+
+<section><div class="wrap split">
+<h2>The challenge</h2>
+<div class="prose">
+<p>Aseptic filling set-up is exacting. Operators install pumps and needles, remove packaging and protective covers, and make aseptic connections inside a Grade A zone, where hands, attention and exposure time all matter.</p>
+<p>Guidance, checks and record-keeping have to happen without pulling that attention away from the task. A screen to tap or a form to fill in is the wrong tool for the moment.</p>
+</div>
+</div></section>
+
+<section><div class="wrap split">
+<h2>The concept</h2>
+<div>
+<div class="prose"><p>Batch Buddy is a conversational companion. The operator simply asks it to stay through the set-up. It asks where they are working, confirms each step, checks critical details and records observations, speaking up with short insights only when they help.</p></div>
+<div class="takeaways" style="margin-top:28px">
+<div><h3>Hands-free by design</h3><p>The operator talks, the assistant listens and logs, and no tapping is needed.</p></div>
+<div><h3>Aware of the step</h3><p>It tracks the zone, the task and the critical checks, such as protective covers and sterile forceps.</p></div>
+<div><h3>Insight, not noise</h3><p>Risk and improvement ideas appear at key moments, kept apart from routine confirmations.</p></div>
+</div>
+</div>
+</div></section>
+
+<section><div class="wrap split full">
+<h2>The conversation, step by step</h2>
+<div>
+<div class="prose"><p>These concept screens follow one real-feeling set-up from start to finish. Operator messages carry the initials JF, and Batch Buddy’s carry the bot icon.</p></div>
+<div class="stage"><h3>Starting the session</h3><p>The operator asks Batch Buddy to stay through the filling pump set-up. It orients itself by asking which zone they are in.</p><div class="phones"><figure><img loading="lazy" src="../images/pfizer/screen-01.png" width="402" height="874" alt="Operator asks Batch Buddy to stay with them through the filling pump set-up"><figcaption>1. Operator opens the session by voice.</figcaption></figure><figure><img loading="lazy" src="../images/pfizer/screen-02.png" width="402" height="874" alt="Batch Buddy asks which zone the operator is in"><figcaption>2. Batch Buddy asks for the zone.</figcaption></figure></div></div>
+<div class="stage"><h3>Installing the filling pumps</h3><p>The operator confirms Zone A and begins removing packaging. Batch Buddy logs the step in Grade A and checks that the Sterinyl covers are still on the pump nipples. After the operator confirms they come off right before the connections, it summarises the step with a heads-up, a risk note and an optimisation idea: a pre-assembled fluid path could reduce connections and time in Grade A.</p><div class="phones"><figure><img loading="lazy" src="../images/pfizer/screen-03.png" width="402" height="874" alt="Operator confirms Zone A and says the pumps are being installed and outer packaging removed"><figcaption>3. Operator confirms zone and task.</figcaption></figure><figure><img loading="lazy" src="../images/pfizer/screen-04.png" width="402" height="874" alt="Batch Buddy logs packaging removal in Grade A and asks if Sterinyl covers are still on the pump nipples"><figcaption>4. Step logged, covers checked.</figcaption></figure><figure><img loading="lazy" src="../images/pfizer/screen-05.png" width="402" height="874" alt="Operator confirms the covers come off right before the connections"><figcaption>5. Covers come off last.</figcaption></figure><figure><img loading="lazy" src="../images/pfizer/screen-06.png" width="402" height="874" alt="Batch Buddy insight card with a heads-up, risk noted and an optimization idea"><figcaption>6. Insight card: heads-up, risk, idea.</figcaption></figure></div></div>
+<div class="stage"><h3>Moving to the filling needles</h3><p>Batch Buddy asks whether sterile forceps are used to remove the covers. Once the operator confirms, it logs the observation, notes that risk is limited but operator proximity to critical parts still matters, and suggests fewer manual connections to lower exposure further.</p><div class="phones"><figure><img loading="lazy" src="../images/pfizer/screen-07.png" width="402" height="874" alt="Operator says they are moving on to the filling needles"><figcaption>7. Operator moves to the needles.</figcaption></figure><figure><img loading="lazy" src="../images/pfizer/screen-08.png" width="402" height="874" alt="Batch Buddy asks whether sterile forceps are used to remove the Sterinyl covers"><figcaption>8. Forceps check.</figcaption></figure><figure><img loading="lazy" src="../images/pfizer/screen-09.png" width="402" height="874" alt="Operator confirms forceps only"><figcaption>9. Operator confirms.</figcaption></figure><figure><img loading="lazy" src="../images/pfizer/screen-10.png" width="402" height="874" alt="Batch Buddy insight card with observation logged, risk noted and a suggested improvement"><figcaption>10. Observation logged, improvement suggested.</figcaption></figure></div></div>
+</div>
+</div></section>
+
+<section><div class="wrap split">
+<h2>Key design decisions</h2>
+<div>
+<div class="pair"><div><small>Decision</small><p>Let the conversation carry the interface.</p></div><div><small>Why</small><p>A live waveform, the spoken words and three controls keep the screen glanceable for people whose hands and attention are on the task.</p></div></div>
+<div class="pair"><div><small>Decision</small><p>Make every speaker instantly clear.</p></div><div><small>Why</small><p>The operator’s initials and the assistant’s bot icon sit on a shared thread line, so the exchange reads at a glance.</p></div></div>
+<div class="pair"><div><small>Decision</small><p>One question at a time, always confirmed.</p></div><div><small>Why</small><p>Short prompts like “Quick check” and confirmations like “Got it — logging…” keep the operator in control and the record accurate.</p></div></div>
+<div class="pair"><div><small>Decision</small><p>Separate insight from chat.</p></div><div><small>Why</small><p>Heads-up, risk and improvement notes sit in a distinct translucent card at key moments, so they are easy to find and don’t get lost in the dialogue.</p></div></div>
+</div>
+</div></section>
+
+<section><div class="wrap split">
+<h2>How I worked</h2>
+<div>
+<div class="pair"><div><small>Focus</small><p>Define the scope from the requirements.</p></div><div><small>How</small><p>I gathered and analysed the client’s requirements first, so the scope and deliverables were clear before design effort grew.</p></div></div>
+<div class="pair"><div><small>Focus</small><p>Stay true to the client’s direction.</p></div><div><small>How</small><p>Content was created in line with the direction the client provided, keeping the experience consistent with their intent.</p></div></div>
+<div class="pair"><div><small>Focus</small><p>Test feasibility with engineering.</p></div><div><small>How</small><p>I collaborated closely with the development team, so designs were feasible and were implemented accurately.</p></div></div>
+<div class="pair"><div><small>Focus</small><p>Treat sound as part of the design.</p></div><div><small>How</small><p>I provided the background audio for the experience, created with ElevenLabs, and handed it over alongside the visual specifications. The audio is background sound only, and I did not provide a voice.</p></div></div>
+</div>
+</div></section>
+
+<section><div class="wrap split">
+<h2>Leadership in action</h2>
+<div class="takeaways">
+<div><h3>Clarity up front</h3><p>A scope grounded in the client’s requirements gave everyone the same target to build towards.</p></div>
+<div><h3>Partnership with engineering</h3><p>Early, close collaboration kept design decisions practical and protected the intent through implementation.</p></div>
+<div><h3>A complete handoff</h3><p>Specifications and background audio arrived together, so developers had what they needed in one package.</p></div>
+</div>
+</div></section>
+
+<section><div class="wrap split">
+<h2>Outcome and learning</h2>
+<div class="prose">
+<p>The project closed with a complete UX handoff to the developers: design specifications and the background audio created with ElevenLabs.</p>
+<p>My main lesson: in a voice-first product, trust is built from small things. Confirm what was heard, log it clearly and speak only when it helps. Clear scope and close engineering collaboration keep that intent intact.</p>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<div class="cta"><a class="btn" href="../index.html#projects">Back to all projects</a><a class="ol" href="../index.html#contact">Get in touch</a></div>
+</div></section>
+<section><div class="wrap"><div class="pn" role="navigation" aria-label="Project navigation"><a class="nx" href="kpmg-am.html"><small>Next project</small><span>KPMG AM</span></a></div></div></section>
+</main>
+<footer><div class="wrap">© 2026 Partha Pratim Saha</div></footer>
+<script>
+(function(){var b=document.querySelector('.navbtn');if(!b)return;var li=b.parentNode;
+function set(o){b.setAttribute('aria-expanded',o?'true':'false');li.classList.toggle('open',o)}
+b.addEventListener('click',function(e){e.stopPropagation();set(!li.classList.contains('open'))});
+document.addEventListener('click',function(e){if(!li.contains(e.target))set(false)});
+li.addEventListener('click',function(e){if(e.target.closest('.dd a'))set(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&li.classList.contains('open')){set(false);b.focus()}});
+})();
+</script>
+</body>
+</html>

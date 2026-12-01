@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Others | Partha Pratim Saha</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAFAF8;--ink:#1C1C1C;--mute:#555B57;--line:#E2E4DE;--acc:#1F6F5C;--tint:#E8F0EC;--on:#fff;--hf:"Fraunces",Georgia,"Times New Roman",serif;--bf:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101512;--ink:#ECEFEA;--mute:#A3AFA8;--line:#26302B;--acc:#6FCDB0;--tint:#16211C;--on:#101512;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101512;--ink:#ECEFEA;--mute:#A3AFA8;--line:#26302B;--acc:#6FCDB0;--tint:#16211C;--on:#101512;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(92px + env(safe-area-inset-top,0px))}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:radial-gradient(900px 520px at 88% -4%,color-mix(in srgb,var(--acc) 15%,transparent),transparent 62%),radial-gradient(760px 520px at -6% 34%,color-mix(in srgb,var(--acc) 9%,transparent),transparent 62%),var(--bg);background-attachment:fixed;color:var(--ink);font:17px/1.7 var(--bf);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--hf);margin:0;font-weight:600;letter-spacing:-.02em;line-height:1.1}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:calc(env(safe-area-inset-top,0px) + 10px);z-index:20;padding:10px 0 0;pointer-events:none}
+nav{display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 10px 0 24px;font:500 14.5px var(--bf);pointer-events:auto;border-radius:999px;background:light-dark(rgba(255,255,255,.55),rgba(255,255,255,.07));border:1px solid light-dark(rgba(255,255,255,.85),rgba(255,255,255,.16));backdrop-filter:blur(24px) saturate(1.8);-webkit-backdrop-filter:blur(24px) saturate(1.8);box-shadow:inset 0 1px 0 light-dark(rgba(255,255,255,.95),rgba(255,255,255,.22)),0 12px 34px -12px rgba(0,0,0,.25)}
+.brand{font:600 18px var(--hf);text-decoration:none;cursor:default}
+nav ul{list-style:none;display:flex;gap:2px;margin:0;padding:0}
+nav li{position:relative}
+nav li>a{display:block;padding:9px 14px;text-decoration:none;color:var(--mute);border-radius:999px;white-space:nowrap}
+nav li>a:hover,nav li:focus-within>a{color:var(--ink);background:light-dark(rgba(255,255,255,.75),rgba(255,255,255,.12))}
+.dd{display:none;position:absolute;right:0;top:100%;min-width:230px;margin-top:0;border-radius:22px;padding:8px;background:linear-gradient(120deg,color-mix(in srgb,var(--acc) 90%,transparent),color-mix(in srgb,color-mix(in srgb,var(--acc) 50%,#2F7FD0) 88%,transparent));border:1px solid rgba(255,255,255,.42);color:var(--on);backdrop-filter:blur(28px) saturate(1.8);-webkit-backdrop-filter:blur(28px) saturate(1.8);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 24px 50px -16px color-mix(in srgb,var(--acc) 70%,transparent);z-index:30}
+.dd::before{content:"";position:absolute;left:0;right:0;top:-16px;height:16px}
+li.open>.dd{display:block}
+@media(hover:hover){li:hover>.dd{display:block}}
+.dd a{display:block;padding:9px 14px;border-radius:14px;text-decoration:none;font-size:14px}
+.dd a:hover{background:rgba(255,255,255,.24)}
+@media(max-width:760px){nav{justify-content:center;padding:0 4px}.brand{display:none}nav ul{gap:0}nav li>a{padding:8px 7px;font-size:12.5px}.dd{position:fixed;left:12px;right:12px;top:calc(86px + env(safe-area-inset-top,0px))}}
+.hero{padding:72px 0 40px}
+.back{display:inline-block;margin-bottom:28px;font-size:15px;color:var(--mute);text-decoration:none}
+.back:hover{color:var(--acc)}
+h1{font-size:clamp(36px,6vw,72px);font-weight:500;letter-spacing:-.03em;line-height:1.04;max-width:16ch}
+.lede{max-width:40em;margin:24px 0 0;font-size:clamp(18px,2vw,21px);color:var(--mute)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:48px 0 0}
+.facts div{padding:18px 20px;border:1px solid var(--line);border-radius:22px;background:var(--tint)}
+.facts dt{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.facts dd{margin:6px 0 0;font:600 16px/1.35 var(--bf)}
+@media(max-width:860px){.facts{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.facts{grid-template-columns:1fr}}
+section{padding:64px 0;border-top:1px solid var(--line)}
+.split{display:grid;grid-template-columns:240px 1fr;gap:48px}
+.split>h2{font-size:clamp(26px,3vw,36px);align-self:start;position:sticky;top:96px}
+@media(max-width:860px){.split{grid-template-columns:1fr;gap:20px}.split>h2{position:static}section{padding:48px 0}}
+.split.full{grid-template-columns:1fr;gap:20px}.split.full>h2{position:static}
+.prose p{margin:0 0 16px;max-width:62ch}
+.prose p:last-child{margin-bottom:0}
+.issues{margin:20px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+.issues li{padding:9px 16px;border:1px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:999px;font-size:15px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:32px;padding:26px 0;border-top:1px solid var(--line)}
+.pair:first-of-type{border-top:0;padding-top:0}
+.pair small{display:block;margin-bottom:6px;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.pair p{margin:0}
+@media(max-width:760px){.pair{grid-template-columns:1fr;gap:14px}}
+figure{margin:0 0 20px}
+figure img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line);background:#fff}
+figcaption{margin-top:8px;font-size:14px;color:var(--mute)}
+.shots{display:grid;grid-template-columns:1fr;gap:28px}
+.takeaways{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.takeaways h3{font-size:20px;margin-bottom:8px}
+.takeaways p{margin:0;color:var(--mute)}
+@media(max-width:760px){.takeaways{grid-template-columns:1fr}}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.btn{font:600 15px/1 var(--bf);padding:17px 28px;border-radius:999px;text-decoration:none;color:var(--on);background:linear-gradient(120deg,color-mix(in srgb,var(--acc) 90%,transparent),color-mix(in srgb,color-mix(in srgb,var(--acc) 50%,#2F7FD0) 88%,transparent));border:1px solid rgba(255,255,255,.42);backdrop-filter:blur(16px) saturate(1.6);-webkit-backdrop-filter:blur(16px) saturate(1.6);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 14px 30px -12px color-mix(in srgb,var(--acc) 70%,transparent)}
+.btn:hover{filter:brightness(1.1)}
+.ol{font:500 15px/1 var(--bf);padding:16px 24px;border:1px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:999px;text-decoration:none}
+.facts{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:22px;align-items:start}
+.gal figure,.one figure{margin:0}
+.one{display:grid;gap:22px;margin-top:22px}
+.mason{columns:3 260px;column-gap:16px;margin-top:22px}
+.mason figure{margin:0 0 16px;break-inside:avoid}
+.narrow{max-width:560px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0;padding:0;list-style:none}
+.chips li{padding:9px 16px;border:1px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:999px;font-size:15px}
+nav li>.navbtn{display:block;padding:9px 14px;border:0;background:none;font:inherit;color:var(--mute);border-radius:999px;white-space:nowrap;cursor:pointer}
+nav li>.navbtn:hover,nav li.open>.navbtn{color:var(--ink);background:light-dark(rgba(255,255,255,.75),rgba(255,255,255,.12))}
+.navbtn:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.dd a[aria-current="page"]{background:rgba(255,255,255,.28)}
+@media(max-width:760px){nav li>.navbtn{padding:8px 7px;font-size:12.5px}}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pn a{display:block;padding:16px 24px;border:1px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:22px;text-decoration:none;max-width:100%}
+.pn a:hover{border-color:var(--acc)}
+.pn small{display:block;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.pn span{font:600 18px var(--hf)}
+.pn .nx{grid-column:2;text-align:right}
+@media(max-width:640px){.pn{grid-template-columns:1fr}.pn .nx{grid-column:auto}}
+.dd,.dd.gr{background:linear-gradient(120deg,var(--acc),color-mix(in srgb,var(--acc) 50%,#2F7FD0))}
+footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+@media(prefers-reduced-transparency:reduce){nav{backdrop-filter:none;background:var(--bg)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav aria-label="Primary">
+<a class="brand" href="../index.html">Partha Pratim Saha</a>
+<ul>
+<li><a href="../index.html">Home</a></li>
+<li><button class="navbtn" type="button" aria-haspopup="true" aria-expanded="false">Projects ▾</button>
+<div class="dd">
+<a href="../index.html#projects">All projects</a>
+<a href="pfizer-ai-wearable.html">Pfizer - AI Wearable</a>
+<a href="kpmg-am.html">KPMG AM</a>
+<a href="1modeling.html">1Modeling</a>
+<a href="project-360.html">Project 360</a>
+<a href="medical-insurance.html">Medical Insurance</a>
+<a href="member-portal.html">Member Portal</a>
+<a href="rental-car.html">Rental Car</a>
+<a href="illustrations.html">Illustrations</a>
+<a href="sculpture.html">Sculpture</a>
+<a href="others.html" aria-current="page">Others</a>
+</div></li>
+<li><a href="../index.html#tools">Tools</a></li>
+<li><a href="../index.html#education">Education &amp; Skills</a></li>
+<li><a href="../index.html#contact">Contact</a></li>
+</ul></nav></div></header>
+
+<main>
+<div class="wrap"><div class="hero">
+<a class="back" href="../index.html#projects">Back to all projects</a>
+<h1>Others</h1>
+<p class="lede">Earlier work from the start of my career, including e-learning projects, interface screens, dashboards and mobile concepts.</p>
+<dl class="facts"><div><dt>Period</dt><dd>Early career</dd></div><div><dt>Includes</dt><dd>E-learning projects</dd></div><div><dt>Range</dt><dd>Interfaces, dashboards, mobile concepts</dd></div></dl>
+</div></div>
+<section><div class="wrap split full"><h2>Earlier work</h2><div><div class="prose"><p>These are older pieces, including some of my first e-learning projects. They show where my design practice began and how it has developed since.</p></div><div class="mason"><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_7bc517d2a3ec43f38c18a672def2dde4~mv2_d_1500_1500_s_2.jpg" alt="Earlier project work 1"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_9c2a1a44f8ea4156ac6a93b8a7d30440~mv2_d_1500_1500_s_2.jpg" alt="Earlier project work 2"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_8a670defa1e74a3bb5870151b46363e3~mv2_d_1500_1500_s_2.jpg" alt="Earlier project work 3"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_2400e9a16c684d04949fbea3a19c89d1~mv2_d_1500_1500_s_2.jpg" alt="Earlier project work 4"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_47bb9cdce68c4f8a9d94b88c67fcd3e9~mv2.jpg" alt="Earlier project work 5"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_cdb9f28adebc49e98a6eb2655b268a0a~mv2_d_5692_5188_s_4_2.jpg" alt="Earlier project work 6"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_619fbcfeae734936a9fc94d66681bc4f~mv2_d_5692_3200_s_4_2.jpg" alt="Earlier project work 7"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_9e2b073e077a4c2db589200f37275e91~mv2.jpg" alt="Earlier project work 8"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_0134f3bfc0684144852bce705e59a47e~mv2_d_5692_3200_s_4_2.jpg" alt="Earlier project work 9"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_7749cc0f64c64a95ba2251a13458070c~mv2.jpg" alt="Earlier project work 10"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_c3c684b413df456992855597fa631daf~mv2.jpg" alt="Earlier project work 11"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_e6319713bf3b46d7853b3f5645a0fa97~mv2_d_1280_1385_s_2.jpg" alt="Earlier project work 12"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_59e4ba9e868344568e0d537dc2b3bdb7~mv2.jpg" alt="Earlier project work 13"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_97ab02f2487742589f55a459bb0847e3~mv2_d_1366_1625_s_2.jpg" alt="Earlier project work 14"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_2897e339f7b8436ebf8ac78754703694~mv2.jpg" alt="Earlier project work 15"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_392534436d014083bca43f516c6bbfaf~mv2.jpg" alt="Earlier project work 16"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_13cf5f0e705840e09fb5924679c0f9dc~mv2_d_2749_2284_s_2.jpg" alt="Earlier project work 17"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_141eed76164a43568a1c45003501d876~mv2_d_2749_2284_s_2.jpg" alt="Earlier project work 18"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_66c82c0fab764946879cf5bc2b7830e1~mv2_d_2749_2284_s_2.jpg" alt="Earlier project work 19"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_0a44017b7b974b4da3c8c7bcb31164e2~mv2_d_2749_2284_s_2.jpg" alt="Earlier project work 20"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_185dada70e464d328737087e72c86762~mv2.jpg" alt="Earlier project work 21"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_78321796df674a09944f34e4079303de~mv2.jpg" alt="Earlier project work 22"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_8294690aab2b45478e075ee39b8f1caa~mv2.jpg" alt="Earlier project work 23"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_35a58517e11e4a6d99f60f9a9366c89a~mv2.jpg" alt="Earlier project work 24"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_b152e5bbb23742cca7436a92221ff361~mv2.jpg" alt="Earlier project work 25"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_80b47ce6ee174217a8de47840bc40e25~mv2.jpg" alt="Earlier project work 26"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_70dff877419745d9978af9d840d67ed2~mv2.jpg" alt="Earlier project work 27"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_0bea4ae8b6df497abcf44e0342c12c1b~mv2.jpg" alt="Earlier project work 28"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_51728ab7cbaa475ea87a8aee74f3681d~mv2.jpg" alt="Earlier project work 29"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_6a4cd4f240f9442fa988fcd00966474d~mv2.jpg" alt="Earlier project work 30"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_53762e8b8b8c4582af2a7fafe9e5f6f6~mv2.jpg" alt="Earlier project work 31"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_77505eaad5c342309aa58d2363dc2789~mv2.jpg" alt="Earlier project work 32"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_0f7a3441af8d4b7f8f4dbf89935858ae~mv2.jpg" alt="Earlier project work 33"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_ae2960e6fb3b4825a40ec6bc3f7ad3e4~mv2.jpg" alt="Earlier project work 34"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_7dfcda823c1042f3a6223cfd789078b2~mv2.jpg" alt="Earlier project work 35"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_c3a8af9ab77243679822cfd990ff7fc3~mv2.jpg" alt="Earlier project work 36"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_3812c226be8c4292800c770eda2c8804~mv2.jpg" alt="Earlier project work 37"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_805549144f4a4998959434ed7fcf62ce~mv2.jpg" alt="Earlier project work 38"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_eaaf46c671b54bad89e5774f41be8749~mv2.jpg" alt="Earlier project work 39"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_6df6e64902134acbb033b1e1482dc768~mv2.jpg" alt="Earlier project work 40"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_ad83305e06cf43118e93e1b2dc520840~mv2.jpg" alt="Earlier project work 41"></figure><figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_25fd1ecaefa14062abb534ff13cfe7bb~mv2.jpg" alt="Earlier project work 42"></figure></div></div></div></section>
+<section><div class="wrap">
+<div class="cta"><a class="btn" href="../index.html#projects">Back to all projects</a><a class="ol" href="../index.html#contact">Get in touch</a></div>
+</div></section>
+<section><div class="wrap"><div class="pn" role="navigation" aria-label="Project navigation"><a href="sculpture.html"><small>Previous project</small><span>Sculpture</span></a></div></div></section>
+</main>
+<footer><div class="wrap">© 2026 Partha Pratim Saha</div></footer>
+<script>
+(function(){var b=document.querySelector('.navbtn');if(!b)return;var li=b.parentNode;
+function set(o){b.setAttribute('aria-expanded',o?'true':'false');li.classList.toggle('open',o)}
+b.addEventListener('click',function(e){e.stopPropagation();set(!li.classList.contains('open'))});
+document.addEventListener('click',function(e){if(!li.contains(e.target))set(false)});
+li.addEventListener('click',function(e){if(e.target.closest('.dd a'))set(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&li.classList.contains('open')){set(false);b.focus()}});
+})();
+</script>
+</body>
+</html>

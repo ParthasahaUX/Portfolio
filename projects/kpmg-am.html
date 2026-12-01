@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KPMG Asset Management | Partha Pratim Saha</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAFAF8;--ink:#1C1C1C;--mute:#555B57;--line:#E2E4DE;--acc:#1F6F5C;--tint:#E8F0EC;--on:#fff;--hf:"Fraunces",Georgia,"Times New Roman",serif;--bf:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101512;--ink:#ECEFEA;--mute:#A3AFA8;--line:#26302B;--acc:#6FCDB0;--tint:#16211C;--on:#101512;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101512;--ink:#ECEFEA;--mute:#A3AFA8;--line:#26302B;--acc:#6FCDB0;--tint:#16211C;--on:#101512;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(92px + env(safe-area-inset-top,0px))}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:radial-gradient(900px 520px at 88% -4%,color-mix(in srgb,var(--acc) 15%,transparent),transparent 62%),radial-gradient(760px 520px at -6% 34%,color-mix(in srgb,var(--acc) 9%,transparent),transparent 62%),var(--bg);background-attachment:fixed;color:var(--ink);font:17px/1.7 var(--bf);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--hf);margin:0;font-weight:600;letter-spacing:-.02em;line-height:1.1}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:calc(env(safe-area-inset-top,0px) + 10px);z-index:20;padding:10px 0 0;pointer-events:none}
+nav{display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 10px 0 24px;font:500 14.5px var(--bf);pointer-events:auto;border-radius:999px;background:light-dark(rgba(255,255,255,.55),rgba(255,255,255,.07));border:1px solid light-dark(rgba(255,255,255,.85),rgba(255,255,255,.16));backdrop-filter:blur(24px) saturate(1.8);-webkit-backdrop-filter:blur(24px) saturate(1.8);box-shadow:inset 0 1px 0 light-dark(rgba(255,255,255,.95),rgba(255,255,255,.22)),0 12px 34px -12px rgba(0,0,0,.25)}
+.brand{font:600 18px var(--hf);text-decoration:none;cursor:default}
+nav ul{list-style:none;display:flex;gap:2px;margin:0;padding:0}
+nav li{position:relative}
+nav li>a{display:block;padding:9px 14px;text-decoration:none;color:var(--mute);border-radius:999px;white-space:nowrap}
+nav li>a:hover,nav li:focus-within>a{color:var(--ink);background:light-dark(rgba(255,255,255,.75),rgba(255,255,255,.12))}
+.dd{display:none;position:absolute;right:0;top:100%;min-width:230px;margin-top:0;border-radius:22px;padding:8px;background:linear-gradient(120deg,color-mix(in srgb,var(--acc) 90%,transparent),color-mix(in srgb,color-mix(in srgb,var(--acc) 50%,#2F7FD0) 88%,transparent));border:1px solid rgba(255,255,255,.42);color:var(--on);backdrop-filter:blur(28px) saturate(1.8);-webkit-backdrop-filter:blur(28px) saturate(1.8);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 24px 50px -16px color-mix(in srgb,var(--acc) 70%,transparent);z-index:30}
+.dd::before{content:"";position:absolute;left:0;right:0;top:-16px;height:16px}
+li.open>.dd{display:block}
+@media(hover:hover){li:hover>.dd{display:block}}
+.dd a{display:block;padding:9px 14px;border-radius:14px;text-decoration:none;font-size:14px}
+.dd a:hover{background:rgba(255,255,255,.24)}
+@media(max-width:760px){nav{justify-content:center;padding:0 4px}.brand{display:none}nav ul{gap:0}nav li>a{padding:8px 7px;font-size:12.5px}.dd{position:fixed;left:12px;right:12px;top:calc(86px + env(safe-area-inset-top,0px))}}
+.hero{padding:72px 0 40px}
+.back{display:inline-block;margin-bottom:28px;font-size:15px;color:var(--mute);text-decoration:none}
+.back:hover{color:var(--acc)}
+h1{font-size:clamp(36px,6vw,72px);font-weight:500;letter-spacing:-.03em;line-height:1.04;max-width:16ch}
+.lede{max-width:40em;margin:24px 0 0;font-size:clamp(18px,2vw,21px);color:var(--mute)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:48px 0 0}
+.facts div{padding:18px 20px;border:1px solid var(--line);border-radius:22px;background:var(--tint)}
+.facts dt{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.facts dd{margin:6px 0 0;font:600 16px/1.35 var(--bf)}
+@media(max-width:860px){.facts{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.facts{grid-template-columns:1fr}}
+section{padding:64px 0;border-top:1px solid var(--line)}
+.split{display:grid;grid-template-columns:240px 1fr;gap:48px}
+.split>h2{font-size:clamp(26px,3vw,36px);align-self:start;position:sticky;top:96px}
+@media(max-width:860px){.split{grid-template-columns:1fr;gap:20px}.split>h2{position:static}section{padding:48px 0}}
+.split.full{grid-template-columns:1fr;gap:20px}.split.full>h2{position:static}
+.prose p{margin:0 0 16px;max-width:62ch}
+.prose p:last-child{margin-bottom:0}
+.issues{margin:20px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+.issues li{padding:9px 16px;border:1px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:999px;font-size:15px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:32px;padding:26px 0;border-top:1px solid var(--line)}
+.pair:first-of-type{border-top:0;padding-top:0}
+.pair small{display:block;margin-bottom:6px;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.pair p{margin:0}
+@media(max-width:760px){.pair{grid-template-columns:1fr;gap:14px}}
+figure{margin:0 0 20px}
+figure img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line);background:#fff}
+figcaption{margin-top:8px;font-size:14px;color:var(--mute)}
+.shots{display:grid;grid-template-columns:1fr;gap:28px}
+.takeaways{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.takeaways h3{font-size:20px;margin-bottom:8px}
+.takeaways p{margin:0;color:var(--mute)}
+@media(max-width:760px){.takeaways{grid-template-columns:1fr}}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.btn{font:600 15px/1 var(--bf);padding:17px 28px;border-radius:999px;text-decoration:none;color:var(--on);background:linear-gradient(120deg,color-mix(in srgb,var(--acc) 90%,transparent),color-mix(in srgb,color-mix(in srgb,var(--acc) 50%,#2F7FD0) 88%,transparent));border:1px solid rgba(255,255,255,.42);backdrop-filter:blur(16px) saturate(1.6);-webkit-backdrop-filter:blur(16px) saturate(1.6);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 14px 30px -12px color-mix(in srgb,var(--acc) 70%,transparent)}
+.btn:hover{filter:brightness(1.1)}
+.ol{font:500 15px/1 var(--bf);padding:16px 24px;border:1px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:999px;text-decoration:none}
+nav li>.navbtn{display:block;padding:9px 14px;border:0;background:none;font:inherit;color:var(--mute);border-radius:999px;white-space:nowrap;cursor:pointer}
+nav li>.navbtn:hover,nav li.open>.navbtn{color:var(--ink);background:light-dark(rgba(255,255,255,.75),rgba(255,255,255,.12))}
+.navbtn:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.dd a[aria-current="page"]{background:rgba(255,255,255,.28)}
+@media(max-width:760px){nav li>.navbtn{padding:8px 7px;font-size:12.5px}}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pn a{display:block;padding:16px 24px;border:1px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:22px;text-decoration:none;max-width:100%}
+.pn a:hover{border-color:var(--acc)}
+.pn small{display:block;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.pn span{font:600 18px var(--hf)}
+.pn .nx{grid-column:2;text-align:right}
+@media(max-width:640px){.pn{grid-template-columns:1fr}.pn .nx{grid-column:auto}}
+.dd,.dd.gr{background:linear-gradient(120deg,var(--acc),color-mix(in srgb,var(--acc) 50%,#2F7FD0))}
+footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+@media(prefers-reduced-transparency:reduce){nav{backdrop-filter:none;background:var(--bg)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav aria-label="Primary">
+<a class="brand" href="../index.html">Partha Pratim Saha</a>
+<ul>
+<li><a href="../index.html">Home</a></li>
+<li><button class="navbtn" type="button" aria-haspopup="true" aria-expanded="false">Projects ▾</button>
+<div class="dd">
+<a href="../index.html#projects">All projects</a>
+<a href="pfizer-ai-wearable.html">Pfizer - AI Wearable</a>
+<a href="kpmg-am.html" aria-current="page">KPMG AM</a>
+<a href="1modeling.html">1Modeling</a>
+<a href="project-360.html">Project 360</a>
+<a href="medical-insurance.html">Medical Insurance</a>
+<a href="member-portal.html">Member Portal</a>
+<a href="rental-car.html">Rental Car</a>
+<a href="illustrations.html">Illustrations</a>
+<a href="sculpture.html">Sculpture</a>
+<a href="others.html">Others</a>
+</div></li>
+<li><a href="../index.html#tools">Tools</a></li>
+<li><a href="../index.html#education">Education &amp; Skills</a></li>
+<li><a href="../index.html#contact">Contact</a></li>
+</ul></nav></div></header>
+
+<main>
+<div class="wrap"><div class="hero">
+<a class="back" href="../index.html#projects">Back to all projects</a>
+<h1>KPMG Asset Management</h1>
+<p class="lede">Leading the UX redesign of a complex audit platform, delivered remotely under tight data controls: from aligning every discipline to handing engineering a build-ready design.</p>
+<dl class="facts">
+<div><dt>Industry</dt><dd>Audit and professional services</dd></div>
+<div><dt>Product</dt><dd>Asset Management web application</dd></div>
+<div><dt>Context</dt><dd>Fully remote during COVID; sensitive data through VDI</dd></div>
+<div><dt>My remit</dt><dd>UX direction, design delivery and developer handoff</dd></div>
+</dl>
+</div></div>
+
+<section><div class="wrap split">
+<h2>The business case</h2>
+<div class="prose">
+<p>Auditors use the Asset Management application to follow money through many channels, from receivables and vendors to operating expenses. Engagements run from a few months to a full year, with partners, managers, associates and tax or advisory specialists working across locations.</p>
+<p>The legacy tool was desktop-only and built for a handful of screen resolutions. After years of daily use, people struggled with it, which made already demanding work harder.</p>
+<ul class="issues"><li>Unfriendly navigation</li><li>Missing validations</li><li>No progress status</li><li>Dated look and feel</li><li>Little user control and freedom</li><li>Inconsistent patterns</li></ul>
+</div>
+</div></section>
+
+<section><div class="wrap split">
+<h2>Direction I set</h2>
+<div class="prose">
+<p>Management chose to revise the application. I framed the redesign around three commitments: a broader view that shows more information at a glance, navigation that feels natural, and the freedom to move back and forth without losing data.</p>
+<p>The visual language had to feel contemporary while staying faithful to KPMG’s own brand components.</p>
+</div>
+</div></section>
+
+<section><div class="wrap split">
+<h2>Strategy: align first, design second</h2>
+<div class="prose">
+<p>The application had many interconnected layers, and the project began during COVID with no shared office. I did not want teams designing and building from different mental models.</p>
+<p>So we opened with a three-day workshop with the client. The project manager, product owner, UX team and developers worked together on whiteboarding and a first user journey, and the developers learned how the backend would behave. Task flows came before screens.</p>
+</div>
+</div></section>
+
+<section><div class="wrap split">
+<h2>Key decisions</h2>
+<div>
+<div class="pair"><div><small>Decision</small><p>Bring every discipline into one workshop before designing.</p></div><div><small>Why</small><p>The product’s layers depend on each other, so UX and engineering needed one shared picture of the flow before any screen existed.</p></div></div>
+<div class="pair"><div><small>Decision</small><p>Make task flows and notes the source of truth.</p></div><div><small>Why</small><p>Video and audio recording were not allowed in Teams meetings. Mind maps in XMind, manual notes and daily client calls kept every requirement traceable.</p></div></div>
+<div class="pair"><div><small>Decision</small><p>Prove capability through proofs of concept.</p></div><div><small>Why</small><p>We were a new vendor. Working proofs and detailed task flows earned confidence faster than promises.</p></div></div>
+<div class="pair"><div><small>Decision</small><p>Report every issue to the client early.</p></div><div><small>Why</small><p>Timely communication let the client help us unblock problems, such as the slow VDI, and keep production moving.</p></div></div>
+</div>
+</div></section>
+
+<section><div class="wrap split">
+<h2>How I map the flow</h2>
+<div>
+<div class="prose"><p>I mostly use XMind to lay out workflows. Here is one example of how a task flow was captured before any screen was drawn.</p></div>
+<figure style="margin-top:20px"><img loading="lazy" src="https://static.wixstatic.com/media/8be837_1e7a0ff5a60e41afa998d6a994eb9d1b~mv2.png/v1/fill/w_979,h_444,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/Work%20Flow.png" alt="XMind workflow diagram for the Asset Management application"></figure>
+</div>
+</div></section>
+
+<section><div class="wrap split">
+<h2>Wireframes</h2>
+<div>
+<div class="prose"><p>The thinking started with wireframes, which let us test structure and navigation before any visual styling.</p></div>
+<figure style="margin-top:20px"><img loading="lazy" src="https://static.wixstatic.com/media/8be837_4f74b6ca96004080a69a4a519b8d652b~mv2.png/v1/fill/w_977,h_469,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/wireframe1.png" alt="Wireframe of the Asset Management application, first screen"></figure>
+<figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_77ab070925cb44489a79d31134b72b15~mv2.png/v1/fill/w_979,h_623,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/wireframe2.png" alt="Wireframe of the Asset Management application, second screen"></figure>
+</div>
+</div></section>
+
+<section><div class="wrap split full">
+<h2>Visual design</h2>
+<div>
+<div class="prose"><p>The final screens follow KPMG’s brand components and give users a broader view with clearer navigation.</p></div>
+<div class="shots" style="margin-top:20px">
+<figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_18af9e8133f24a94bbc3f9ede3927d68~mv2.png/v1/fill/w_978,h_449,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/VD1.png" alt="Visual design screen 1"></figure>
+<figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_7032fdafffb14f75892de5fd08ad3704~mv2.png/v1/fill/w_978,h_449,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/VD2.png" alt="Visual design screen 2"></figure>
+<figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_23de79c04d284c49914a5983e785ecb6~mv2.png/v1/fill/w_978,h_461,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/VD3.png" alt="Visual design screen 3"></figure>
+<figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_7613d02a6b86462bbe33647b7e7246bb~mv2.png/v1/fill/w_978,h_594,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/VD4.png" alt="Visual design screen 4"></figure>
+</div>
+</div>
+</div></section>
+
+<section><div class="wrap split">
+<h2>Design specifications</h2>
+<div>
+<div class="prose"><p>Detailed styles for every component were provided to the development team, so the build would match the visual design accurately.</p></div>
+<figure style="margin-top:20px"><img loading="lazy" src="https://static.wixstatic.com/media/8be837_64577bba4cb24382a268664403394ebf~mv2.png/v1/fill/w_978,h_231,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Redline1.png" alt="Redline specification sheet 1"></figure>
+<figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_0fa3e614f5ce40b1ae38fd9c19e74bc0~mv2.png/v1/fill/w_978,h_449,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/Redline2.png" alt="Redline specification sheet 2"></figure>
+<figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_b19ee1581280452a80fb077cebcf1882~mv2.png/v1/fill/w_978,h_431,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/Redline3.png" alt="Redline specification sheet 3"></figure>
+<figure><img loading="lazy" src="https://static.wixstatic.com/media/8be837_5247eb255c504a3780c842a18f5d4a5e~mv2.png/v1/fill/w_978,h_316,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Redline4.png" alt="Redline specification sheet 4"></figure>
+</div>
+</div></section>
+
+<section><div class="wrap split">
+<h2>Leadership in action</h2>
+<div class="takeaways">
+<div><h3>Protecting the work</h3><p>Leadership owned data security and client confidence, so the team could focus on design while working in a sensitive environment.</p></div>
+<div><h3>Earning trust</h3><p>As a new vendor, we proved ourselves at each step with proofs of concept, task flows and steady communication.</p></div>
+<div><h3>Keeping teams in step</h3><p>Daily contact with the client and close work with developers kept the build aligned with the flows, style guide and expectations.</p></div>
+</div>
+</div></section>
+
+<section><div class="wrap split">
+<h2>Outcome and learning</h2>
+<div class="prose">
+<p>The engagement produced a revised application design that meets the objective: a broader view, friendlier navigation and support for back-and-forth movement. Engineering received the workflows, wireframes, visual design screens and detailed redline specifications above.</p>
+<p>My main lesson: on a complex, remote and sensitive project, shared understanding and visible trust matter as much as the screens. The clearest way to build both is to align early and communicate often.</p>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<div class="cta"><a class="btn" href="../index.html#projects">Back to all projects</a><a class="ol" href="../index.html#contact">Get in touch</a></div>
+</div></section>
+<section><div class="wrap"><div class="pn" role="navigation" aria-label="Project navigation"><a href="pfizer-ai-wearable.html"><small>Previous project</small><span>Pfizer - AI Wearable</span></a><a class="nx" href="1modeling.html"><small>Next project</small><span>1Modeling</span></a></div></div></section>
+</main>
+<footer><div class="wrap">© 2026 Partha Pratim Saha</div></footer>
+<script>
+(function(){var b=document.querySelector('.navbtn');if(!b)return;var li=b.parentNode;
+function set(o){b.setAttribute('aria-expanded',o?'true':'false');li.classList.toggle('open',o)}
+b.addEventListener('click',function(e){e.stopPropagation();set(!li.classList.contains('open'))});
+document.addEventListener('click',function(e){if(!li.contains(e.target))set(false)});
+li.addEventListener('click',function(e){if(e.target.closest('.dd a'))set(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&li.classList.contains('open')){set(false);b.focus()}});
+})();
+</script>
+</body>
+</html>
