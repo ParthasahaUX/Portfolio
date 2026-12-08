@@ -80,6 +80,8 @@ nav li>.navbtn:hover,nav li.open>.navbtn{color:var(--ink);background:light-dark(
 .pn .nx{grid-column:2;text-align:right}
 @media(max-width:640px){.pn{grid-template-columns:1fr}.pn .nx{grid-column:auto}}
 .dd,.dd.gr{background:linear-gradient(120deg,var(--acc),color-mix(in srgb,var(--acc) 50%,#2F7FD0))}
+.tk4{grid-template-columns:repeat(2,1fr)}
+@media(max-width:760px){.tk4{grid-template-columns:1fr}}
 footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 @media(prefers-reduced-transparency:reduce){nav{backdrop-filter:none;background:var(--bg)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -148,12 +150,34 @@ footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--mute);fo
 </div></section>
 
 <section><div class="wrap split">
+<h2>Defining success: KPIs</h2>
+<div>
+<div class="prose"><p>A redesign needs a definition of success before the first wireframe. I turned each legacy-system problem into a measurable outcome, so design reviews, the client and engineering all had the same yardstick.</p></div>
+<div style="margin-top:24px">
+<div class="pair"><div><small>Legacy problem</small><p>Unfriendly navigation</p></div><div><small>Success measure</small><p>Task completion rate and time on task for key audit tasks, plus navigation success in usability tests.</p></div></div>
+<div class="pair"><div><small>Legacy problem</small><p>Missing validations</p></div><div><small>Success measure</small><p>Data-entry error rate and the amount of rework needed after submission.</p></div></div>
+<div class="pair"><div><small>Legacy problem</small><p>No progress status</p></div><div><small>Success measure</small><p>Users can say where they are in a process, checked during usability testing.</p></div></div>
+<div class="pair"><div><small>Legacy problem</small><p>Little user control and freedom</p></div><div><small>Success measure</small><p>Back-and-forth tasks completed without losing data.</p></div></div>
+<div class="pair"><div><small>Legacy problem</small><p>Inconsistent patterns and a dated look</p></div><div><small>Success measure</small><p>Share of screens built from approved components, design QA findings per build phase, and a satisfaction rating from users.</p></div></div>
+</div>
+<h3 style="font-size:22px;margin:40px 0 18px">How the plan unfolds</h3>
+<div class="takeaways tk4">
+<div><h3>Baseline</h3><p>Heuristic evaluation of the legacy tool and a record of current task flows and pain points.</p></div>
+<div><h3>During design</h3><p>Usability testing of design options, iteration reviews and a retrospective after each round, all against the same measures.</p></div>
+<div><h3>During build</h3><p>Design QA at every development phase, with test reports that give developers clear issues to fix.</p></div>
+<div><h3>After release</h3><p>Review the same measures with the client and feed the findings into the next iteration.</p></div>
+</div>
+</div>
+</div></section>
+
+<section><div class="wrap split">
 <h2>Key decisions</h2>
 <div>
 <div class="pair"><div><small>Decision</small><p>Bring every discipline into one workshop before designing.</p></div><div><small>Why</small><p>The product’s layers depend on each other, so UX and engineering needed one shared picture of the flow before any screen existed.</p></div></div>
 <div class="pair"><div><small>Decision</small><p>Make task flows and notes the source of truth.</p></div><div><small>Why</small><p>Video and audio recording were not allowed in Teams meetings. Mind maps in XMind, manual notes and daily client calls kept every requirement traceable.</p></div></div>
 <div class="pair"><div><small>Decision</small><p>Prove capability through proofs of concept.</p></div><div><small>Why</small><p>We were a new vendor. Working proofs and detailed task flows earned confidence faster than promises.</p></div></div>
 <div class="pair"><div><small>Decision</small><p>Report every issue to the client early.</p></div><div><small>Why</small><p>Timely communication let the client help us unblock problems, such as the slow VDI, and keep production moving.</p></div></div>
+<div class="pair"><div><small>Decision</small><p>Close every design iteration with a retrospective.</p></div><div><small>Why</small><p>A short, open session on what worked, what did not and what to change gave the team a regular place to learn, so each round started from the lessons of the last.</p></div></div>
 </div>
 </div></section>
 
@@ -203,7 +227,7 @@ footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--mute);fo
 <div class="takeaways">
 <div><h3>Protecting the work</h3><p>Leadership owned data security and client confidence, so the team could focus on design while working in a sensitive environment.</p></div>
 <div><h3>Earning trust</h3><p>As a new vendor, we proved ourselves at each step with proofs of concept, task flows and steady communication.</p></div>
-<div><h3>Keeping teams in step</h3><p>Daily contact with the client and close work with developers kept the build aligned with the flows, style guide and expectations.</p></div>
+<div><h3>Keeping teams in step</h3><p>Daily contact with the client and close work with developers kept the build aligned with the flows, style guide and expectations. Regular retrospectives carried lessons from one iteration into the next.</p></div>
 </div>
 </div></section>
 
