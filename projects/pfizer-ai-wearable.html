@@ -93,6 +93,7 @@ nav li>.navbtn:hover,nav li.open>.navbtn{color:var(--ink);background:light-dark(
 .callout strong{display:block;font:600 20px var(--hf);margin-bottom:8px}
 .callout p{margin:0;color:var(--mute);max-width:none}
 @media(max-width:760px){.callout{grid-column:1/-1}}
+.facts{grid-template-columns:repeat(auto-fit,minmax(165px,1fr))}
 footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 @media(prefers-reduced-transparency:reduce){nav{backdrop-filter:none;background:var(--bg)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -130,18 +131,16 @@ footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--mute);fo
 <dl class="facts">
 <div><dt>Client</dt><dd>Pfizer</dd></div>
 <div><dt>Product</dt><dd>Voice-first AI assistant for wearables, with agentic behaviors</dd></div>
-<div><dt>Setting</dt><dd>Aseptic filling set-up in a Grade A zone</dd></div>
+<div><dt>Client direction</dt><dd>Conversational UX, voice-first</dd></div><div><dt>Setting</dt><dd>Aseptic filling set-up in a Grade A zone</dd></div>
 <div><dt>My remit</dt><dd>Requirements, scope, content, UX handoff and background audio</dd></div>
 </dl>
 </div></div>
 
-<section><div class="wrap split">
-<h2>The challenge</h2>
-<div class="prose">
-<p>Aseptic filling set-up is exacting. Operators install pumps and needles, remove packaging and protective covers, and make aseptic connections inside a Grade A zone, where hands, attention and exposure time all matter.</p>
-<p>Guidance, checks and record-keeping have to happen without pulling that attention away from the task. A screen to tap or a form to fill in is the wrong tool for the moment.</p>
-</div>
-</div></section>
+<section><div class="wrap split"><h2>The challenge</h2><div><div class="prose">
+<p>The main challenge was content, not layout. The experience is a conversation, so every scenario, such as setting up the filling pumps or moving on to the filling needles, needed a step-by-step script: what the operator says, how Batch Buddy replies, which checks it raises and when it offers an insight.</p>
+<p>I am a UX designer, not a writer. The client gave me hint text for each scenario, and my job was to turn it into a clear sequence of turns. The wording also had to be accurate and short, because aseptic filling is exacting, with protective covers, sterile forceps and a Grade A zone, and the people using it have busy hands and little attention to spare.</p>
+<p>AI helped a great deal. I used it to draft and refine the sequences from the client’s hints and to try alternative phrasings, then reviewed and shaped every sequence myself against the client’s hint text. That turned the biggest challenge into a repeatable way of working across scenarios.</p>
+</div></div></div></section>
 
 <section><div class="wrap split">
 <h2>The concept</h2>
@@ -153,6 +152,7 @@ footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--mute);fo
 <div><h3>Insight, not noise</h3><p>Risk and improvement ideas appear at key moments, kept apart from routine confirmations.</p></div>
 </div>
 <div class="prose" style="margin-top:28px"><p><strong>An agentic approach.</strong> Batch Buddy does more than answer questions. It stays with a task from start to finish, keeps track of context, takes the initiative with checks, records observations on the operator’s behalf, and reasons about risk to suggest improvements. That agentic behavior shaped the design: the assistant says in plain words what it is logging, so the operator can confirm or correct it, and the operator stays in control of every physical step.</p></div>
+<div class="prose" style="margin-top:18px"><p><strong>Conversational UX.</strong> The client chose a conversational UX direction, so the product is a dialogue between the operator and the assistant. The screens show what that looks like: Batch Buddy takes turns instead of talking over the operator, asks one short question at a time, confirms what it heard before moving on, and keeps a friendly, plain-spoken tone, with brief acknowledgements such as “Perfect” and “Nice and clean”. Longer insights step out of the chat into a card, so the conversation itself stays light and easy to follow. My work was to bring that direction into a clear scope, content and a handoff the developers could build from.</p></div>
 </div>
 </div></section>
 
@@ -167,13 +167,14 @@ footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--mute);fo
 </div></section>
 
 <section><div class="wrap split">
-<h2>Key design decisions</h2>
+<h2>Design principles in the concept</h2>
 <div>
-<div class="pair"><div><small>Decision</small><p>Let the conversation carry the interface.</p></div><div><small>Why</small><p>A live waveform, the spoken words and three controls keep the screen glanceable for people whose hands and attention are on the task.</p></div></div>
-<div class="pair"><div><small>Decision</small><p>Make every speaker instantly clear.</p></div><div><small>Why</small><p>The operator’s initials and the assistant’s bot icon sit on a shared thread line, so the exchange reads at a glance.</p></div></div>
-<div class="pair"><div><small>Decision</small><p>One question at a time, always confirmed.</p></div><div><small>Why</small><p>Short prompts like “Quick check” and confirmations like “Got it — logging…” keep the operator in control and the record accurate.</p></div></div>
-<div class="pair"><div><small>Decision</small><p>Separate insight from chat.</p></div><div><small>Why</small><p>Heads-up, risk and improvement notes sit in a distinct translucent card at key moments, so they are easy to find and don’t get lost in the dialogue.</p></div></div>
-<div class="pair"><div><small>Decision</small><p>Keep the operator in control of an assistant that acts.</p></div><div><small>Why</small><p>Because Batch Buddy logs and flags things on the operator’s behalf, it states each action as it happens, such as “Got it — logging packaging removal in Grade A”. The operator can hear what was recorded and correct it straight away.</p></div></div>
+<div class="pair"><div><small>Principle</small><p>Let the conversation carry the interface.</p></div><div><small>Why</small><p>A live waveform, the spoken words and three controls keep the screen glanceable for people whose hands and attention are on the task.</p></div></div>
+<div class="pair"><div><small>Principle</small><p>Make every speaker instantly clear.</p></div><div><small>Why</small><p>The operator’s initials and the assistant’s bot icon sit on a shared thread line, so the exchange reads at a glance.</p></div></div>
+<div class="pair"><div><small>Principle</small><p>One question at a time, always confirmed.</p></div><div><small>Why</small><p>Short prompts like “Quick check” and confirmations like “Got it — logging…” keep the operator in control and the record accurate.</p></div></div>
+<div class="pair"><div><small>Principle</small><p>Separate insight from chat.</p></div><div><small>Why</small><p>Heads-up, risk and improvement notes sit in a distinct translucent card at key moments, so they are easy to find and don’t get lost in the dialogue.</p></div></div>
+<div class="pair"><div><small>Principle</small><p>Keep the operator in control of an assistant that acts.</p></div><div><small>Why</small><p>Because Batch Buddy logs and flags things on the operator’s behalf, it states each action as it happens, such as “Got it — logging packaging removal in Grade A”. The operator can hear what was recorded and correct it straight away.</p></div></div>
+<div class="pair"><div><small>Principle</small><p>Support the client’s conversational direction.</p></div><div><small>Why</small><p>The client set the conversational UX direction. In a conversational interface the words are the interface, so my role was to support it through scope, content and a clear handoff. Short prompts, one question at a time, confirmations and a friendly, plain tone keep the exchange natural for someone whose hands and attention are busy.</p></div></div>
 </div>
 </div></section>
 
@@ -181,7 +182,7 @@ footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--mute);fo
 <h2>How I worked</h2>
 <div>
 <div class="pair"><div><small>Focus</small><p>Define the scope from the requirements.</p></div><div><small>How</small><p>I gathered and analysed the client’s requirements first, so the scope and deliverables were clear before design effort grew.</p></div></div>
-<div class="pair"><div><small>Focus</small><p>Stay true to the client’s direction.</p></div><div><small>How</small><p>Content was created in line with the direction the client provided, keeping the experience consistent with their intent.</p></div></div>
+<div class="pair"><div><small>Focus</small><p>Stay true to the client’s direction.</p></div><div><small>How</small><p>Content was created in line with the direction the client provided, keeping the experience consistent with their intent. The conversational UX approach was the client’s decision, and my work followed it. I wrote the step-by-step sequences from the hint text the client supplied, using AI to draft and refine them.</p></div></div>
 <div class="pair"><div><small>Focus</small><p>Test feasibility with engineering.</p></div><div><small>How</small><p>I collaborated closely with the development team, so designs were feasible and were implemented accurately.</p></div></div>
 <div class="pair"><div><small>Focus</small><p>Treat sound as part of the design.</p></div><div><small>How</small><p>I provided the background audio for the experience, created with ElevenLabs, and handed it over alongside the visual specifications. The audio is background sound only, and I did not provide a voice.</p></div></div>
 </div>
