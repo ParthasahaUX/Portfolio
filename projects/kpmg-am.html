@@ -86,16 +86,24 @@ footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--mute);fo
 @media(prefers-reduced-transparency:reduce){nav{backdrop-filter:none;background:var(--bg)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .eh{font-size:22px;margin:40px 0 18px}
+/* navigation fixes */
+.dd::before{display:none}
+li:not(.open)>.dd{display:none}
+li.open>.dd{display:block}
+@media(max-width:860px){.brand{display:none}nav{justify-content:center;padding:0 4px}}
+@media(max-width:760px){nav{position:relative}nav li:has(>.dd){position:static}nav li>.dd{position:absolute;left:0;right:0;top:calc(100% + 8px)}}
+@media(max-width:760px),(max-height:620px){nav li>.dd{max-height:calc(100vh - 110px);max-height:calc(100dvh - 110px);overflow-y:auto;overscroll-behavior:contain}}
+@media(max-width:420px){header .wrap{padding:0 8px}nav li>a,nav li>.navbtn{padding:8px 5px;font-size:11.5px}}
 </style>
 </head>
 <body>
 <header><div class="wrap"><nav aria-label="Primary">
-<a class="brand" href="index.html">Partha Pratim Saha</a>
+<a class="brand" href="../index.html">Partha Pratim Saha</a>
 <ul>
-<li><a href="index.html">Home</a></li>
+<li><a href="../index.html">Home</a></li>
 <li><button class="navbtn" type="button" aria-haspopup="true" aria-expanded="false">Projects ▾</button>
 <div class="dd">
-<a href="index.html#projects">All projects</a>
+<a href="../index.html#projects">All projects</a>
 <a href="pfizer-ai-wearable.html">Pfizer - AI Wearable</a>
 <a href="kpmg-am.html" aria-current="page">KPMG AM</a>
 <a href="1modeling.html">1Modeling</a>
@@ -107,14 +115,14 @@ footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--mute);fo
 <a href="sculpture.html">Sculpture</a>
 <a href="others.html">Others</a>
 </div></li>
-<li><a href="index.html#tools">Tools</a></li>
-<li><a href="index.html#education">Education &amp; Skills</a></li>
-<li><a href="index.html#contact">Contact</a></li>
+<li><a href="../index.html#tools">Tools</a></li>
+<li><a href="../index.html#education">Education &amp; Skills</a></li>
+<li><a href="../index.html#contact">Contact</a></li>
 </ul></nav></div></header>
 
 <main>
 <div class="wrap"><div class="hero">
-<a class="back" href="index.html#projects">Back to all projects</a>
+<a class="back" href="../index.html#projects">Back to all projects</a>
 <h1>KPMG Asset Management</h1>
 <p class="lede">Leading the UX redesign of a complex audit platform, delivered remotely under tight data controls: from aligning every discipline to handing engineering a build-ready design.</p>
 <dl class="facts">
@@ -274,18 +282,22 @@ footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--mute);fo
 </div></section>
 
 <section><div class="wrap">
-<div class="cta"><a class="btn" href="index.html#projects">Back to all projects</a><a class="ol" href="index.html#contact">Get in touch</a></div>
+<div class="cta"><a class="btn" href="../index.html#projects">Back to all projects</a><a class="ol" href="../index.html#contact">Get in touch</a></div>
 </div></section>
 <section><div class="wrap"><div class="pn" role="navigation" aria-label="Project navigation"><a href="pfizer-ai-wearable.html"><small>Previous project</small><span>Pfizer - AI Wearable</span></a><a class="nx" href="1modeling.html"><small>Next project</small><span>1Modeling</span></a></div></div></section>
 </main>
 <footer><div class="wrap">© 2026 Partha Pratim Saha</div></footer>
 <script>
-(function(){var b=document.querySelector('.navbtn');if(!b)return;var li=b.parentNode;
-function set(o){b.setAttribute('aria-expanded',o?'true':'false');li.classList.toggle('open',o)}
-b.addEventListener('click',function(e){e.stopPropagation();set(!li.classList.contains('open'))});
-document.addEventListener('click',function(e){if(!li.contains(e.target))set(false)});
+(function(){var b=document.querySelector('.navbtn');if(!b)return;var li=b.parentNode,hov=false,t;
+function set(o){clearTimeout(t);if(!o)hov=false;b.setAttribute('aria-expanded',o?'true':'false');li.classList.toggle('open',o)}
+li.addEventListener('pointerenter',function(e){if(e.pointerType!=='mouse')return;clearTimeout(t);if(!li.classList.contains('open')){set(true);hov=true}});
+li.addEventListener('pointerleave',function(e){if(e.pointerType==='mouse')t=setTimeout(function(){set(false)},200)});
+b.addEventListener('click',function(){if(hov){hov=false;return}set(!li.classList.contains('open'))});
+document.addEventListener('pointerdown',function(e){if(!li.contains(e.target))set(false)});
+li.addEventListener('focusout',function(e){if(e.relatedTarget&&!li.contains(e.relatedTarget))set(false)});
 li.addEventListener('click',function(e){if(e.target.closest('.dd a'))set(false)});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&li.classList.contains('open')){set(false);b.focus()}});
+window.addEventListener('pageshow',function(){set(false)});
 })();
 </script>
 </body>
