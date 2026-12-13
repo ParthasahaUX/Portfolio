@@ -85,16 +85,17 @@ nav li>.navbtn:hover,nav li.open>.navbtn{color:var(--ink);background:light-dark(
 footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 @media(prefers-reduced-transparency:reduce){nav{backdrop-filter:none;background:var(--bg)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.eh{font-size:22px;margin:40px 0 18px}
 </style>
 </head>
 <body>
 <header><div class="wrap"><nav aria-label="Primary">
-<a class="brand" href="../index.html">Partha Pratim Saha</a>
+<a class="brand" href="index.html">Partha Pratim Saha</a>
 <ul>
-<li><a href="../index.html">Home</a></li>
+<li><a href="index.html">Home</a></li>
 <li><button class="navbtn" type="button" aria-haspopup="true" aria-expanded="false">Projects ▾</button>
 <div class="dd">
-<a href="../index.html#projects">All projects</a>
+<a href="index.html#projects">All projects</a>
 <a href="pfizer-ai-wearable.html">Pfizer - AI Wearable</a>
 <a href="kpmg-am.html" aria-current="page">KPMG AM</a>
 <a href="1modeling.html">1Modeling</a>
@@ -106,14 +107,14 @@ footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--mute);fo
 <a href="sculpture.html">Sculpture</a>
 <a href="others.html">Others</a>
 </div></li>
-<li><a href="../index.html#tools">Tools</a></li>
-<li><a href="../index.html#education">Education &amp; Skills</a></li>
-<li><a href="../index.html#contact">Contact</a></li>
+<li><a href="index.html#tools">Tools</a></li>
+<li><a href="index.html#education">Education &amp; Skills</a></li>
+<li><a href="index.html#contact">Contact</a></li>
 </ul></nav></div></header>
 
 <main>
 <div class="wrap"><div class="hero">
-<a class="back" href="../index.html#projects">Back to all projects</a>
+<a class="back" href="index.html#projects">Back to all projects</a>
 <h1>KPMG Asset Management</h1>
 <p class="lede">Leading the UX redesign of a complex audit platform, delivered remotely under tight data controls: from aligning every discipline to handing engineering a build-ready design.</p>
 <dl class="facts">
@@ -130,6 +131,39 @@ footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--mute);fo
 <p>Auditors use the Asset Management application to follow money through many channels, from receivables and vendors to operating expenses. Engagements run from a few months to a full year, with partners, managers, associates and tax or advisory specialists working across locations.</p>
 <p>The legacy tool was desktop-only and built for a handful of screen resolutions. After years of daily use, people struggled with it, which made already demanding work harder.</p>
 <ul class="issues"><li>Unfriendly navigation</li><li>Missing validations</li><li>No progress status</li><li>Dated look and feel</li><li>Little user control and freedom</li><li>Inconsistent patterns</li></ul>
+</div>
+</div></section>
+
+<section><div class="wrap split">
+<h2>Empathy</h2>
+<div>
+<div class="prose"><p>Behind every legacy problem is a person working to a deadline. These maps are proto-personas inferred from the project context and known problems, not quotes or findings from recorded interviews. They are starting points to validate with auditors.</p></div>
+<h3 class="eh">Associate: enters and checks the detail</h3>
+<div class="takeaways tk4"><div><h3>Says</h3><p>“Did that save? Which items are still open?”</p></div><div><h3>Thinks</h3><p>One missed entry could mean redoing the work.</p></div><div><h3>Does</h3><p>Keys in receivables, vendor and expense data, then rechecks it by hand.</p></div><div><h3>Feels</h3><p>Anxious under deadlines, unsure of progress.</p></div><div><h3>Pains</h3><p>No validations, no status, hard navigation.</p></div><div><h3>Gains</h3><p>Errors caught at entry and a clear next step.</p></div></div>
+<h3 class="eh">Manager: reviews and keeps the engagement moving</h3>
+<div class="takeaways tk4"><div><h3>Says</h3><p>“Where do we stand, and what is blocked?”</p></div><div><h3>Thinks</h3><p>I answer for the quality and the timeline.</p></div><div><h3>Does</h3><p>Reviews work, sends items back and follows up across locations.</p></div><div><h3>Feels</h3><p>Stretched, and wary of late surprises.</p></div><div><h3>Pains</h3><p>Progress is hard to see and patterns differ between screens.</p></div><div><h3>Gains</h3><p>Status at a glance and safe movement between items.</p></div></div>
+<h3 class="eh">Partner: signs off</h3>
+<div class="takeaways tk4"><div><h3>Says</h3><p>“Show me the risks and what is still unresolved.”</p></div><div><h3>Thinks</h3><p>Can I stand behind this opinion?</p></div><div><h3>Does</h3><p>Dips in briefly to check key figures and approve.</p></div><div><h3>Feels</h3><p>Accountable and short of time.</p></div><div><h3>Pains</h3><p>Too many steps to reach the picture that matters.</p></div><div><h3>Gains</h3><p>A broad view with exceptions easy to find.</p></div></div>
+<h3 class="eh">Tax or advisory specialist: joins for specific questions</h3>
+<div class="takeaways tk4"><div><h3>Says</h3><p>“I only need my part, with its context.”</p></div><div><h3>Thinks</h3><p>I hope I am looking at the latest figures.</p></div><div><h3>Does</h3><p>Moves in and out of engagements and consults the audit team.</p></div><div><h3>Feels</h3><p>Disoriented after time away.</p></div><div><h3>Pains</h3><p>Unfamiliar navigation and inconsistent patterns.</p></div><div><h3>Gains</h3><p>Quick orientation and predictable screens.</p></div></div>
+<h3 class="eh">Journey through an engagement</h3>
+<div class="pair"><div><small>Stage and feeling</small><p>Plan and set up: hopeful, but facing a lot to organise.</p></div><div><small>Opportunity</small><p>Show the scope, owners and starting status in one view.</p></div></div>
+<div class="pair"><div><small>Stage and feeling</small><p>Gather and enter data: focused, then tired.</p></div><div><small>Opportunity</small><p>Validate as people type and keep partial work.</p></div></div>
+<div class="pair"><div><small>Stage and feeling</small><p>Trace and verify: wary of losing the thread.</p></div><div><small>Opportunity</small><p>Let people move back and forth without losing data.</p></div></div>
+<div class="pair"><div><small>Stage and feeling</small><p>Review and rework: tense as comments arrive.</p></div><div><small>Opportunity</small><p>Show what changed, what is open and who has it.</p></div></div>
+<div class="pair"><div><small>Stage and feeling</small><p>Sign off: pressed for time, wanting certainty.</p></div><div><small>Opportunity</small><p>Surface exceptions and completion status first.</p></div></div>
+<h3 class="eh">From empathy to design</h3>
+<div class="pair"><div><small>How might we</small><p>How might we help people find their way in a layered product?</p></div><div><small>Design response</small><p>Natural, consistent navigation.</p></div></div>
+<div class="pair"><div><small>How might we</small><p>How might we prevent mistakes before they cost rework?</p></div><div><small>Design response</small><p>Clear validations with plain guidance on how to fix each one.</p></div></div>
+<div class="pair"><div><small>How might we</small><p>How might we show people where they are?</p></div><div><small>Design response</small><p>Visible progress status.</p></div></div>
+<div class="pair"><div><small>How might we</small><p>How might we let people change their minds safely?</p></div><div><small>Design response</small><p>Back-and-forth movement that keeps data.</p></div></div>
+<div class="pair"><div><small>How might we</small><p>How might we make long days easier on the eyes and memory?</p></div><div><small>Design response</small><p>A broader view and familiar KPMG brand components.</p></div></div>
+<h3 class="eh">Inclusive and everyday conditions</h3>
+<div class="takeaways tk4"><div><h3>Long sessions</h3><p>Readable type, strong contrast and calm screens reduce fatigue.</p></div><div><h3>Many screen sizes</h3><p>The legacy tool suited only a few resolutions, so layouts need to adapt.</p></div><div><h3>Keyboard and vision needs</h3><p>Keyboard access, visible focus and status that never relies on color alone.</p></div><div><h3>Slow remote access</h3><p>Through VDI, people need feedback on loading and saving, and work that is not lost.</p></div></div>
+<h3 class="eh">Empathy for the delivery team</h3>
+<div class="pair"><div><small>Who and what they faced</small><p>The client, trusting a new vendor with sensitive data.</p></div><div><small>How we supported them</small><p>Proofs of concept, early issue reporting and daily calls.</p></div></div>
+<div class="pair"><div><small>Who and what they faced</small><p>Developers, building a layered product remotely.</p></div><div><small>How we supported them</small><p>A shared workshop, task flows and redline specifications.</p></div></div>
+<div class="pair"><div><small>Who and what they faced</small><p>The UX team, unable to record meetings and working on a slow VDI.</p></div><div><small>How we supported them</small><p>Manual notes, XMind maps, retrospectives and escalating blockers to the client.</p></div></div>
 </div>
 </div></section>
 
@@ -240,7 +274,7 @@ footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--mute);fo
 </div></section>
 
 <section><div class="wrap">
-<div class="cta"><a class="btn" href="../index.html#projects">Back to all projects</a><a class="ol" href="../index.html#contact">Get in touch</a></div>
+<div class="cta"><a class="btn" href="index.html#projects">Back to all projects</a><a class="ol" href="index.html#contact">Get in touch</a></div>
 </div></section>
 <section><div class="wrap"><div class="pn" role="navigation" aria-label="Project navigation"><a href="pfizer-ai-wearable.html"><small>Previous project</small><span>Pfizer - AI Wearable</span></a><a class="nx" href="1modeling.html"><small>Next project</small><span>1Modeling</span></a></div></div></section>
 </main>
