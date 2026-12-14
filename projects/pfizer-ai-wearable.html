@@ -98,6 +98,7 @@ footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--mute);fo
 @media(prefers-reduced-transparency:reduce){nav{backdrop-filter:none;background:var(--bg)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
+<style>.cs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}@media(max-width:640px){.cs{grid-template-columns:1fr}}.cs h3{font-size:21px;margin:0 0 12px}.cs ul{margin:0;padding-left:20px;max-width:62ch}.cs li{margin:0 0 8px}.cs li::marker{color:var(--acc)}</style>
 </head>
 <body>
 <header><div class="wrap"><nav aria-label="Primary">
@@ -136,11 +137,7 @@ footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--mute);fo
 </dl>
 </div></div>
 
-<section><div class="wrap split"><h2>The challenge</h2><div><div class="prose">
-<p>The main challenge was content, not layout. The experience is a conversation, so every scenario, such as setting up the filling pumps or moving on to the filling needles, needed a step-by-step script: what the operator says, how Batch Buddy replies, which checks it raises and when it offers an insight.</p>
-<p>I am a UX designer, not a writer. The client gave me hint text for each scenario, and my job was to turn it into a clear sequence of turns. The wording also had to be accurate and short, because aseptic filling is exacting, with protective covers, sterile forceps and a Grade A zone, and the people using it have busy hands and little attention to spare.</p>
-<p>AI helped a great deal. I used it to draft and refine the sequences from the client’s hints and to try alternative phrasings, then reviewed and shaped every sequence myself against the client’s hint text. That turned the biggest challenge into a repeatable way of working across scenarios.</p>
-</div></div></div></section>
+
 
 <section><div class="wrap split">
 <h2>The concept</h2>
@@ -155,6 +152,7 @@ footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--mute);fo
 <div class="prose" style="margin-top:18px"><p><strong>Conversational UX.</strong> The client chose a conversational UX direction, so the product is a dialogue between the operator and the assistant. The screens show what that looks like: Batch Buddy takes turns instead of talking over the operator, asks one short question at a time, confirms what it heard before moving on, and keeps a friendly, plain-spoken tone, with brief acknowledgements such as “Perfect” and “Nice and clean”. Longer insights step out of the chat into a card, so the conversation itself stays light and easy to follow. My work was to bring that direction into a clear scope, content and a handoff the developers could build from.</p></div>
 </div>
 </div></section>
+<section><div class="wrap split"><h2>The challenge</h2><div class="cs"><div><h3>Challenges</h3><ul><li>The main challenge was content, not layout: every scenario needed a step-by-step conversation script.</li><li>I am a UX designer, not a writer, and the client gave only hint text for each scenario.</li><li>Wording had to be accurate and short, because aseptic filling is exacting and operators have busy hands and little attention to spare.</li></ul></div><div><h3>Solutions</h3><ul><li>Used AI to draft and refine sequences from the client’s hints and to try alternative phrasings.</li><li>Reviewed and shaped every sequence myself against the client’s hint text.</li><li>Turned this into a repeatable way of working across scenarios.</li></ul></div></div></div></section>
 
 <section><div class="wrap split full">
 <h2>The conversation, step by step</h2>
